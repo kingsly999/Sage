@@ -1,0 +1,2580 @@
+/*web screen laptop-1920(100)*/
+@media screen and (min-width:1920px)  {
+  
+
+  .login {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(45, 98, 237, 1);
+        text-align: center;
+        line-height: 15.00px;
+        letter-spacing: 0.90px;
+        color: rgba(255, 255, 255, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 18.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 405.00px;
+      height: 30.00px;
+      left: 1420.00px;
+      top: 680.50px;
+  
+  }
+  
+  .forget-pas {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(45, 98, 237, 1);
+        -webkit-text-stroke: unset;
+        font-size: 15.00px;
+        font-weight: 500;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 137.00px;
+      height: 19.00px;
+      left: 1700.00px;
+      top: 739.50px;
+  
+  }
+  
+   .details {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: 454.00px;
+      height: 188.50px;
+      left: 1413.50px;
+      top: 435.00px;
+  
+  }
+  
+   .user {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: auto;
+      height: 73.50px;
+      left: 0.00px;
+      top: 0.00px;
+      right: 0.00px;
+  
+  }
+  
+   .username1 {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.7799999713897705;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 22.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 64.00px;
+      height: 27.00px;
+      left: 0.50px;
+      top: 4.50px;
+  
+  }
+  
+   .userin {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        stroke: rgba(112, 112, 112, 1);
+            stroke-width: 1.00px;
+            stroke-linecap: butt;
+        box-shadow: none;
+        width: 400.00px;
+      height: 3.00px;
+      left: -20.00px;
+      top: 41.00px;
+  
+  }
+  
+   .password {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: auto;
+      height: 73.50px;
+      left: 0.00px;
+      right: 0.00px;
+      bottom: 0.00px;
+  
+  }
+  
+   .password1 {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.7099999785423279;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 22.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 110.00px;
+      height: 27.00px;
+      left: 0.50px;
+      top: 4.50px;
+  
+  }
+  
+  .passin {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        stroke: rgba(112, 112, 112, 1);
+            stroke-width: 1.00px;
+            stroke-linecap: butt;
+        box-shadow: none;
+        width: 400.00px;
+      height: 3.00px;
+      left: -20.00px;
+      top: 65.00px;
+  
+  }
+  
+   .tittle {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.6600000262260437;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: center;
+        line-height: 20.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: unset;
+        font-size: 30.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 248.00px;
+      height: 37.00px;
+      left: 1519.00px;
+      top: 312.50px;
+  
+  }
+  
+   .sage {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+      
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 150.00px;
+      height: 55.00px;
+      left: 1562.00px;
+      top: 215.00px;
+  
+  }
+  
+   .gktlogo {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 333.00px;
+      height: 161.00px;
+      left: 70.00px;
+      top: 20.00px;
+  
+  }
+  
+  .vector {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 1642.00px;
+      height: 924.00px;
+      left: -118.00px;
+      top: 0.00px;
+  
+  }
+  /* i-mac screen(1916-150)*/
+  
+  }
+  @media screen  and (max-width:1916px)  {
+    
+  
+       .gktlogo {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+      
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: white;
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 294.00px;
+      height: 142.00px;
+      left: 15.00px;
+      top: 0.00px;
+  
+  }
+  
+  .details {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: 333.00px;
+      height: 202.21px;
+      left: 940.50px;
+      top: 328.29px;
+  
+  }
+  
+   .user {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: auto;
+      height: 78.21px;
+      left: 0.00px;
+      top: 0.00px;
+      right: 0.00px;
+  
+  }
+  
+   .username1 {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.7799999713897705;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 22.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 64.00px;
+      height: 27.00px;
+      left: 0.31px;
+      top: 4.50px;
+  
+  }
+  
+   .userin {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        stroke: rgba(112, 112, 112, 1);
+            stroke-width: 1.00px;
+            stroke-linecap: butt;
+        box-shadow: none;
+        width: 306.00px;
+      height: 1.00px;
+      left: -18.00px;
+      top: 30.71px;
+  
+  }
+  
+   .password {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: auto;
+      height: 78.50px;
+      left: 0.00px;
+      right: 0.00px;
+      bottom: 10.00px;
+  
+  }
+  
+   .password1 {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.7099999785423279;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 22.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 110.00px;
+      height: 27.00px;
+      left: 0.31px;
+      top: 4.50px;
+  
+  }
+  
+   .passin {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        stroke: rgba(112, 112, 112, 1);
+            stroke-width: 1.00px;
+            stroke-linecap: butt;
+        box-shadow: none;
+        width: 306.00px;
+      height: 1.00px;
+      left: -10.00px;
+      top: 45.00px;
+  
+  }
+  
+   .tittle {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.6600000262260437;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: center;
+        line-height: 20.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: unset;
+        font-size: 25.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 206.00px;
+      height: 30.00px;
+      left: 1010.36px;
+      top: 255.25px;
+  
+  }
+  
+   .sage {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+       
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 100.10px;
+      height: 36.50px;
+      left: 1050.86px;
+      top: 195.26px;
+  
+  }
+  
+   .forget-pas {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(45, 98, 237, 1);
+        -webkit-text-stroke: unset;
+        font-size: 15.00px;
+        font-weight: 500;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 137.00px;
+      height: 19.00px;
+      left: 1140.00px;
+      top: 578.40px;
+  
+  }
+  
+  .login {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(45, 98, 237, 1);
+        text-align: center;
+        line-height: 15.00px;
+        letter-spacing: 0.90px;
+        color: rgba(255, 255, 255, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 18.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 310.00px;
+      height: 30.00px;
+      left: 960.92px;
+      top: 535.91px;
+  
+  }
+  
+   .vector {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+     
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 1126.00px;
+      height: 550.00px;
+      left: -105.00px;
+      top: 50.00px;
+  
+  }
+  }
+  
+  /* Mobile phones(all devices)*/
+  @media  screen  
+    and (min-width: 200px) 
+    and (max-width:429px)
+    
+  
+     {
+      .gktlogo {
+        position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+          opacity: 1;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          background-color: rgba(255, 255, 255, 0);
+          border-bottom-color: rgba(112, 112, 112, 1);
+          border-bottom-style: none;
+          border-bottom-width: 1.00px;
+          border-left-color: rgba(112, 112, 112, 1);
+          border-left-style: none;
+          border-left-width: 1.00px;
+          border-right-color: rgba(112, 112, 112, 1);
+          border-right-style: none;
+          border-right-width: 1.00px;
+          border-top-color: rgba(112, 112, 112, 1);
+          border-top-style: none;
+          border-top-width: 1.00px;
+          border-top-left-radius: 0.00px;
+          border-top-right-radius: 0.00px;
+          border-bottom-left-radius: 0.00px;
+          border-bottom-right-radius: 0.00px;
+          box-shadow: none;
+          width: 130.00px;
+        height: 63.00px;
+        left: 10.00px;
+        top: 19.00px;
+    
+    }
+    
+     .sage {
+        position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+         
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+          opacity: 1;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          background-color: rgba(255, 255, 255, 0);
+          border-bottom-color: rgba(112, 112, 112, 1);
+          border-bottom-style: none;
+          border-bottom-width: 1.00px;
+          border-left-color: rgba(112, 112, 112, 1);
+          border-left-style: none;
+          border-left-width: 1.00px;
+          border-right-color: rgba(112, 112, 112, 1);
+          border-right-style: none;
+          border-right-width: 1.00px;
+          border-top-color: rgba(112, 112, 112, 1);
+          border-top-style: none;
+          border-top-width: 1.00px;
+          border-top-left-radius: 0.00px;
+          border-top-right-radius: 0.00px;
+          border-bottom-left-radius: 0.00px;
+          border-bottom-right-radius: 0.00px;
+          box-shadow: none;
+          width: 100.10px;
+        height: 36.50px;
+        left: 121.00px;
+        top: 334.50px;
+    
+    }
+    
+    .tittle {
+        position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          opacity: 0.6600000262260437;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          background-color: rgba(255, 255, 255, 0);
+          text-align: center;
+          line-height: 20.00px;
+          letter-spacing: 0.00px;
+          color: rgba(0, 0, 0, 1);
+          -webkit-text-stroke: unset;
+          font-size: 22.00px;
+          font-weight: 700;
+        font-style: normal;
+          font-family: Montserrat, Arial;
+          text-decoration: none;
+          box-shadow: none;
+          overflow-x: unset;
+          overflow-y: unset;
+          white-space: pre;
+          width: 182.00px;
+        height: 27.00px;
+        left: 89.00px;
+        top: 390.50px;
+    
+    }
+    
+    .details {
+    
+          display: block;
+          position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          opacity: 1;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          overflow-x: unset;
+          overflow-y: unset;
+          background-color: transparent;
+          width: 332.21px;
+        height: 134.92px;
+        left: 16.50px;
+        top: 453.94px;
+    
+    }
+    
+     .user {
+    
+          display: block;
+          position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          opacity: 1;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          overflow-x: unset;
+          overflow-y: unset;
+          background-color: transparent;
+          width: auto;
+        height: 56.52px;
+        left: 0.00px;
+        top: 0.00px;
+        right: -0.00px;
+    
+    }
+    
+     .username1 {
+        position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          opacity: 0.7799999713897705;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          background-color: rgba(255, 255, 255, 0);
+          text-align: left;
+          line-height: 18.00px;
+          letter-spacing: 0.00px;
+          color: rgba(0, 0, 0, 1);
+          -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+          font-size: 17.00px;
+          font-weight: 700;
+        font-style: normal;
+          font-family: Montserrat, Arial;
+          text-decoration: none;
+          box-shadow: none;
+          overflow-x: unset;
+          overflow-y: unset;
+          white-space: pre;
+          width: 49.00px;
+        height: 20.00px;
+        left: 0.00px;
+        top: 1.00px;
+    
+    }
+    
+     .userin {
+        position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          opacity: 1;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          stroke: rgba(112, 112, 112, 1);
+              stroke-width: 1.00px;
+              stroke-linecap: butt;
+          box-shadow: none;
+          width: 332.22px;
+        height: 3.00px;
+        left: -19.00px;
+        top: 20.02px;
+    
+    }
+    
+     .password {
+    
+          display: block;
+          position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          opacity: 1;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          overflow-x: unset;
+          overflow-y: unset;
+          background-color: transparent;
+          width: auto;
+        height: 47.89px;
+        left: 0.00px;
+        right: -0.00px;
+        bottom: -0.00px;
+    
+    }
+    
+     .password1 {
+        position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          opacity: 0.7099999785423279;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          background-color: rgba(255, 255, 255, 0);
+          text-align: left;
+          line-height: 18.00px;
+          letter-spacing: 0.00px;
+          color: rgba(0, 0, 0, 1);
+          -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+          font-size: 16.00px;
+          font-weight: 700;
+        font-style: normal;
+          font-family: Montserrat, Arial;
+          text-decoration: none;
+          box-shadow: none;
+          overflow-x: unset;
+          overflow-y: unset;
+          white-space: pre;
+          width: 80.00px;
+        height: 19.00px;
+        left: 0.00px;
+        top: 0.50px;
+    
+    }
+    
+     .passin {
+        position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          opacity: 1;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          stroke: rgba(112, 112, 112, 1);
+              stroke-width: 1.00px;
+              stroke-linecap: butt;
+          box-shadow: none;
+          width: 332.22px;
+        height: 3.00px;
+        left: -0.00px;
+        top: 34.39px;
+    
+    }
+    
+    .forget-pas {
+        position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          opacity: 1;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          background-color: rgba(255, 255, 255, 0);
+          text-align: left;
+          line-height: 18.00px;
+          letter-spacing: 0.00px;
+          color: rgba(45, 98, 237, 1);
+          -webkit-text-stroke: unset;
+          font-size: 15.00px;
+          font-weight: 500;
+        font-style: normal;
+          font-family: Montserrat, Arial;
+          text-decoration: none;
+          box-shadow: none;
+          overflow-x: unset;
+          overflow-y: unset;
+          white-space: pre;
+          width: 137.00px;
+        height: 19.00px;
+        left: 220.00px;
+        top: 660.94px;
+    
+    }
+    
+     
+    .login {
+        position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+          opacity: 1;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          background-color:rgba(45, 98, 237, 1);
+          text-align: center;
+          line-height: 15.00px;
+          letter-spacing: 0.90px;
+          color: rgba(255, 255, 255, 1);
+          -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+          font-size: 18.00px;
+          font-weight: 700;
+        font-style: normal;
+          font-family: Montserrat, Arial;
+          text-decoration: none;
+          box-shadow: none;
+          overflow-x: unset;
+          overflow-y: unset;
+          white-space: pre;
+          width: 335.00px;
+        height: 28.00px;
+        left: 14.00px;
+        top: 623.50px;
+    
+    }
+    
+     .vector {
+        position: absolute;
+          box-sizing: content-box;
+          -ms-transform: rotate(0.00deg);
+        -webkit-transform: rotate(0.00deg);
+        transform: rotate(0.00deg);
+        -ms-transform-origin: center;
+        -webkit-transform-origin: center;
+        transform-origin: center;
+         
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+          opacity: 1;
+          cursor: default;
+          margin-top: 0.00px;
+          margin-right: 0.00px;
+          margin-bottom: 0.00px;
+          margin-left: 0.00px;
+          padding-top: 0.00px;
+          padding-right: 0.00px;
+          padding-bottom: 0.00px;
+          padding-left: 0.00px;
+          background-color: rgba(255, 255, 255, 0);
+          border-bottom-color: rgba(112, 112, 112, 1);
+          border-bottom-style: none;
+          border-bottom-width: 1.00px;
+          border-left-color: rgba(112, 112, 112, 1);
+          border-left-style: none;
+          border-left-width: 1.00px;
+          border-right-color: rgba(112, 112, 112, 1);
+          border-right-style: none;
+          border-right-width: 1.00px;
+          border-top-color: rgba(112, 112, 112, 1);
+          border-top-style: none;
+          border-top-width: 1.00px;
+          border-top-left-radius: 0.00px;
+          border-top-right-radius: 0.00px;
+          border-bottom-left-radius: 0.00px;
+          border-bottom-right-radius: 0.00px;
+          box-shadow: none;
+          width: 465.00px;
+        height: 262.00px;
+        left: -51.00px;
+        top: 45.00px;
+    
+    }
+  }
+  /*phone*/
+  @media screen and (min-width:430)and (max-width:440) {
+   
+  
+    .sage {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 100.10px;
+      height: 36.50px;
+      left: 159.21px;
+      top: 432.50px;
+  
+  }
+  
+   .tittle {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.6600000262260437;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: center;
+        line-height: 20.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: unset;
+        font-size: 25.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 206.00px;
+      height: 30.00px;
+      left: 113.25px;
+      top: 528.84px;
+  
+  }
+  
+   .details {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: 332.21px;
+      height: 147.92px;
+      left: 38.50px;
+      top: 604.00px;
+  
+  }
+  
+   .user {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: auto;
+      height: 61.52px;
+      left: 0.00px;
+      top: 0.00px;
+      right: -0.00px;
+  
+  }
+   .username1 {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.7799999713897705;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 22.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 64.00px;
+      height: 27.00px;
+      left: 0.00px;
+      top: 4.50px;
+  
+  }
+  
+   .userin {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        stroke: rgba(112, 112, 112, 1);
+            stroke-width: 1.00px;
+            stroke-linecap: butt;
+        box-shadow: none;
+        width: 332.22px;
+      height: 3.00px;
+      left: -0.00px;
+      top: 59.02px;
+  
+  }
+  
+  .password {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: auto;
+      height: 53.89px;
+      left: 0.00px;
+      right: -0.00px;
+      bottom: -0.00px;
+  
+  }
+  
+   .password1 {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.7099999785423279;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 22.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 110.00px;
+      height: 27.00px;
+      left: 0.00px;
+      top: 4.50px;
+  
+  }
+  
+   .passin {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        stroke: rgba(112, 112, 112, 1);
+            stroke-width: 1.00px;
+            stroke-linecap: butt;
+        box-shadow: none;
+        width: 332.22px;
+      height: 3.00px;
+      left: -0.00px;
+      top: 51.39px;
+  
+  }
+  
+  .forget-pas {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(45, 98, 237, 1);
+        -webkit-text-stroke: unset;
+        font-size: 15.00px;
+        font-weight: 500;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 137.00px;
+      height: 19.00px;
+      left: 234.21px;
+      top: 850.48px;
+  
+  }
+  
+   .login {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: 332.00px;
+      height: 48.00px;
+      left: 35.00px;
+      top: 793.00px;
+  
+  }
+  
+  .login {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: center;
+        line-height: 15.00px;
+        letter-spacing: 0.90px;
+        color: rgba(255, 255, 255, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 18.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 64.00px;
+      height: 22.00px;
+      left: 138.26px;
+      top: 20.39px;
+  
+  }
+  
+   .gktlogo {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 204.00px;
+      height: 99.00px;
+      left: 21.00px;
+      top: 21.00px;
+  
+  }
+  
+   .vector {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 541.00px;
+      height: 304.00px;
+      left: -55.00px;
+      top: 134.00px;
+  
+  }
+  }
+  
+  /*custom size*/
+  @media screen 
+  and (max-width:2880)
+  and (max-height:1620) {
+    
+  
+    .gktlogo {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+       
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: red;
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 195.00px;
+      height: 94.00px;
+      left: 39.00px;
+      top: 20.00px;
+  
+  }
+  
+   .details {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: 332.21px;
+      height: 147.92px;
+      left: 811.50px;
+      top: 234.00px;
+  
+  }
+  
+   .user {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: auto;
+      height: 61.52px;
+      left: 0.00px;
+      top: 0.00px;
+      right: -0.00px;
+  
+  }
+  
+   .username1 {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.7799999713897705;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 22.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 64.00px;
+      height: 27.00px;
+      left: 0.00px;
+      top: 4.50px;
+  
+  }
+  
+   .userin {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        stroke: rgba(112, 112, 112, 1);
+            stroke-width: 1.00px;
+            stroke-linecap: butt;
+        box-shadow: none;
+        width: 332.22px;
+      height: 3.00px;
+      left: -0.00px;
+      top: 59.02px;
+  
+  }
+  
+   .password {
+  
+        display: block;
+        position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        overflow-x: unset;
+        overflow-y: unset;
+        background-color: transparent;
+        width: auto;
+      height: 53.89px;
+      left: 0.00px;
+      right: -0.00px;
+      bottom: -0.00px;
+  
+  }
+  
+   .password1 {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.7099999785423279;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 22.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 110.00px;
+      height: 27.00px;
+      left: 0.00px;
+      top: 4.50px;
+  
+  }
+  
+  .passin {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        stroke: rgba(112, 112, 112, 1);
+            stroke-width: 1.00px;
+            stroke-linecap: butt;
+        box-shadow: none;
+        width: 332.22px;
+      height: 3.00px;
+      left: -0.00px;
+      top: 51.39px;
+  
+  }
+  
+  .tittle {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 0.6600000262260437;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: center;
+        line-height: 20.00px;
+        letter-spacing: 0.00px;
+        color: rgba(0, 0, 0, 1);
+        -webkit-text-stroke: unset;
+        font-size: 25.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 206.00px;
+      height: 30.00px;
+      left: 882.25px;
+      top: 149.84px;
+  
+  }
+  
+   .sage {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+       
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 100.10px;
+      height: 36.50px;
+      left: 925.56px;
+      top: 89.50px;
+  
+  }
+  
+   .forget-pas {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: left;
+        line-height: 18.00px;
+        letter-spacing: 0.00px;
+        color: rgba(45, 98, 237, 1);
+        -webkit-text-stroke: unset;
+        font-size: 15.00px;
+        font-weight: 500;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 137.00px;
+      height: 19.00px;
+      left: 1011.21px;
+      top: 464.48px;
+  
+  }
+  
+  .login {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        text-align: center;
+        line-height: 15.00px;
+        letter-spacing: 0.90px;
+        color: rgba(255, 255, 255, 1);
+        -webkit-text-stroke: 1.00px rgba(0, 0, 0, 0);
+        font-size: 18.00px;
+        font-weight: 700;
+      font-style: normal;
+        font-family: Montserrat, Arial;
+        text-decoration: none;
+        box-shadow: none;
+        overflow-x: unset;
+        overflow-y: unset;
+        white-space: pre;
+        width: 64.00px;
+      height: 22.00px;
+      left: 138.26px;
+      top: 20.39px;
+  
+  }
+  
+   .vector {
+      position: absolute;
+        box-sizing: content-box;
+        -ms-transform: rotate(0.00deg);
+      -webkit-transform: rotate(0.00deg);
+      transform: rotate(0.00deg);
+      -ms-transform-origin: center;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+        
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+        opacity: 1;
+        cursor: default;
+        margin-top: 0.00px;
+        margin-right: 0.00px;
+        margin-bottom: 0.00px;
+        margin-left: 0.00px;
+        padding-top: 0.00px;
+        padding-right: 0.00px;
+        padding-bottom: 0.00px;
+        padding-left: 0.00px;
+        background-color: rgba(255, 255, 255, 0);
+        border-bottom-color: rgba(112, 112, 112, 1);
+        border-bottom-style: none;
+        border-bottom-width: 1.00px;
+        border-left-color: rgba(112, 112, 112, 1);
+        border-left-style: none;
+        border-left-width: 1.00px;
+        border-right-color: rgba(112, 112, 112, 1);
+        border-right-style: none;
+        border-right-width: 1.00px;
+        border-top-color: rgba(112, 112, 112, 1);
+        border-top-style: none;
+        border-top-width: 1.00px;
+        border-top-left-radius: 0.00px;
+        border-top-right-radius: 0.00px;
+        border-bottom-left-radius: 0.00px;
+        border-bottom-right-radius: 0.00px;
+        box-shadow: none;
+        width: 887.00px;
+      height: 499.00px;
+      left: -75.00px;
+      bottom: 0.00px;
+  
+  }
+  
+  }
