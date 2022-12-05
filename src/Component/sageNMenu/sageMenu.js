@@ -70,7 +70,7 @@ const BasicExample = () => {
             })}
             {/* <Nav.Link href="/gksage/reqCollWrkFlo">New Requirement</Nav.Link> */}
           </Nav>
-          <Nav className="colorBgwhite">
+          {/* <Nav className="colorBgwhite">
             <Nav.Link className="menuColorBubble classPrimary rounded-circle" onClick={ e => {setMenuColor("primary"); sessionStorage.setItem("themeColor","primary")}}></Nav.Link>
             <Nav.Link className="menuColorBubble classSecondary rounded-circle" onClick={ e => {setMenuColor("secondary"); sessionStorage.setItem("themeColor","secondary")}}></Nav.Link>
             <Nav.Link className="menuColorBubble classInfo rounded-circle" onClick={ e => {setMenuColor("info"); sessionStorage.setItem("themeColor","info")}}></Nav.Link>
@@ -78,7 +78,7 @@ const BasicExample = () => {
             <Nav.Link className="menuColorBubble classWarning rounded-circle" onClick={ e => {setMenuColor("warning"); sessionStorage.setItem("themeColor","warning")}}></Nav.Link>
             <Nav.Link className="menuColorBubble classDark rounded-circle" onClick={ e => {setMenuColor("dark"); sessionStorage.setItem("themeColor","dark")}}></Nav.Link>
             <Nav.Link className="menuColorBubble classLight rounded-circle" onClick={ e => {setMenuColor("light"); sessionStorage.setItem("themeColor","light")}}></Nav.Link>
-          </Nav>
+          </Nav> */}
           <Nav>
             
             <Navbar.Text className="username">{user_name}</Navbar.Text>

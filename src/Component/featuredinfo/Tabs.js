@@ -112,11 +112,11 @@ function a11yProps(index) {
 
 export default function BasicTabs() {
 
-  useEffect( () => {
-    if(!(localStorage.getItem("token"))){
-       navigate('/gksage');
-      }
-    },[]);
+  // useEffect( () => {
+  //   if(!(localStorage.getItem("token"))){
+  //      navigate('/gksage');
+  //     }
+  //   },[]);
   window.Id = localStorage.getItem("Id");
   const [value, setValue] = useState(0);
   const[lead_generation,setLead_generation] = useState('Opportunity');
@@ -1034,13 +1034,13 @@ let propHandleSubmit = async(e) => {
 
       <TabPanel value={value} index={0}>
     
-      <div >
+      <div className="featured1">
     
-    <div className="featured1">  </div>
+    {/* <div >  </div> */}
    
 
     <div className="b1">
-            <div className="a1"></div>
+            <div className="a1">
       <div className="reqno"> 
               
           <div className="desc"><DescriptionIcon className="des-icon"/></div>
@@ -1048,9 +1048,10 @@ let propHandleSubmit = async(e) => {
         < div  className="reqno1">{window.Id}</ div >  
       </div>
       </div>
+      </div>
       
       <div className="b2">
-      <div className="a1"></div>
+      <div className="a1">
       <div className="featureditem1"> 
        
             <div className="ss"><SupportAgentIcon  className="des-icon"/></div>
@@ -1059,10 +1060,10 @@ let propHandleSubmit = async(e) => {
         < div  className="salesname1">{user}</ div >
       </div>
       </div>
-      
+      </div>
 
       <div className="b3">
-      <div className="a1"></div>
+      <div className="a1">
       <div className="featuredItem1">
        
             <div className="dss1"><PermContactCalendarIcon className="des-icon"/> </div>
@@ -1071,9 +1072,9 @@ let propHandleSubmit = async(e) => {
         < div  className="delspcname1">{delivery_spoc}</ div >
       </div>
       </div>
-      
+      </div>
       <div className="b4">
-      <div className="a1"> </div>
+      <div className="a1"> 
       <div className="featuredItem1"> 
        
             <div className="ec"><CurrencyRupeeIcon className="des-icon"/></div>
@@ -1083,9 +1084,9 @@ let propHandleSubmit = async(e) => {
 
       </div>
       </div>
-     
+      </div>
       <div className="b5">
-      <div className="a1"></div>
+      <div className="a1">
       <div className="featuredItem1">
           <div className="pv1">
             <NoteAddIcon className="des-icon"/> </div>
@@ -1093,18 +1094,18 @@ let propHandleSubmit = async(e) => {
         < div  className="reqno2"></ div >
       </div>
       </div>
-      
+      </div>
       <div className="b6">
-      <div className="a1">  </div>
+      <div className="a1">  
       <div className="featuredItem1">
          <div className="pu1"><CalendarMonthIcon className="des-icon"/> </div>
           < div  className="featuredmoney6">Po Date</ div >
          <div className="reqno2"></div>
         </div>
         </div>
-        
-        <div >
-        <div className="container50"></div>
+        </div>
+        <div className="container50">
+        {/* <div "></div> */}
            <div className="left">
            <div className="ld">
                 <form>

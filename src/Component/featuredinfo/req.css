@@ -70,8 +70,8 @@
           background-color: transparent;
           width: 260.00px;
         height: 158.00px;
-        left: 58.00px;
-        top: 188.00px;
+        left: 24.00px;
+        top: 20.00px;
     
     }
     
@@ -423,8 +423,8 @@
         background-color: transparent;
         width: 260.00px;
       height: 158.00px;
-      left: 362.00px;
-      top: 188.00px;
+      left: 325.00px;
+      top: 20.00px;
   
   }
   
@@ -531,8 +531,8 @@
     background-color: transparent;
     width: 260.00px;
   height: 158.00px;
-  left: 680.00px;
-  top: 188.00px;
+  left: 635.00px;
+  top: 20.00px;
 
 }
 .dss1 {
@@ -689,8 +689,8 @@
     background-color: transparent;
     width: 260.00px;
   height: 158.00px;
-  left: 989.00px;
-  top: 188.00px;
+  left: 939.00px;
+  top: 20.00px;
 
 }
 .ec {
@@ -806,8 +806,8 @@
     background-color: transparent;
     width: 260.00px;
   height: 158.00px;
-  left: 1300.00px;
-  top: 188.00px;
+  left: 1250.00px;
+  top: 20.00px;
 
 }
 .pv1 {
@@ -924,8 +924,8 @@
     background-color: transparent;
     width: 260.00px;
   height: 158.00px;
-  left: 1602.00px;
-  top: 188.00px;
+  left: 1565.00px;
+  top: 20.00px;
 
 }
 .pu1 {
@@ -1058,8 +1058,8 @@
         filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902));
           width: 1854.00px;
         height: 304.00px;
-        left: 33.00px;
-        top: 378.00px;
+        left: 0.00px;
+        top: 240.00px;
     
     }
     
@@ -1089,8 +1089,8 @@
           background-color: transparent;
           width: 446.00px;
         height: 39.00px;
-        left: 59.00px;
-        top: 405.00px;
+        left: 35.00px;
+        top: 15.00px;
     
     }
     
@@ -1129,7 +1129,7 @@
           white-space: pre;
           width: 151.00px;
         height: 20.00px;
-        left: -15.00px;
+        left: -31.00px;
         top: 10.00px;
     
     }
@@ -1205,8 +1205,8 @@
           background-color: transparent;
           width: 446.00px;
         height: 39.00px;
-        left: 59.00px;
-        top: 466.00px;
+        left: 35.00px;
+        top: 75.00px;
     
     }
     .dss {
@@ -1235,8 +1235,8 @@
         background-color: transparent;
         width: 444.00px;
       height: 39.00px;
-      left: 61.00px;
-      top: 533.00px;
+      left: 35.00px;
+      top: 140.00px;
   
   }
 
@@ -1265,8 +1265,8 @@
         background-color: transparent;
         width: 444.00px;
       height: 39.00px;
-      left: 61.00px;
-      top: 600.00px;
+      left: 35.00px;
+      top: 205.00px;
   }
   
   .center {
@@ -1386,11 +1386,12 @@
     width: 163.00px;
   height: 43.00px;
   left: 886.00px;
-  top: 600.00px;
+  top: 230.00px;
   background-color:blue;
   color: white;
   font-weight: 700;
   border-radius: 15px;
+  border-width: 0px;
   
 
 }
@@ -1421,9 +1422,12 @@ transform-origin: center;
   width: 163.00px;
 height: 43.00px;
 left: 886.00px;
-top: 600.00px;
+top: 230.00px;
 background-color:blue;
 color: white;
+border-width: 0px;
+border-radius: 15px;
+
 
 }
 }
@@ -1448,24 +1452,24 @@ color: white;
           padding-bottom: 0.00px;
           padding-left: 0.00px;
           background-color: rgba(255, 255, 255, 1);
-          border-bottom-color: rgba(112, 112, 112, 1);
+          border-bottom-color: rgba(112, 112, 112, 0.2);
           border-bottom-style: solid;
           border-bottom-width: 0.20px;
-          border-left-color: rgba(112, 112, 112, 1);
+          border-left-color: rgba(112, 112, 112, 0.2);
           border-left-style: solid;
           border-left-width: 0.20px;
-          border-right-color: rgba(112, 112, 112, 1);
+          border-right-color: rgba(112, 112, 112, 0.2);
           border-right-style: solid;
           border-right-width: 0.20px;
-          border-top-color: rgba(112, 112, 112, 1);
+          border-top-color: rgba(112, 112, 112, 0.2);
           border-top-style: solid;
           border-top-width: 0.20px;
           border-top-left-radius: 14.00px;
           border-top-right-radius: 14.00px;
           border-bottom-left-radius: 14.00px;
           border-bottom-right-radius: 14.00px;
-          -webkit-filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902));
-        filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902));
+          -webkit-filter: drop-shadow(2px 2px 10px rgba(0, 0, 0, 0.1607843137254902));
+        /* filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902));  */
           width: 1225.00px;
         height: 137.00px;
         left: 38.00px;
@@ -1498,8 +1502,8 @@ color: white;
         background-color: transparent;
         width: 140.00px;
       height: 109.00px;
-      left: 77.00px;
-      top: 109.00px;
+      left: 35.00px;
+      top: 14.00px;
   
   }
   .a1 {
@@ -1522,24 +1526,24 @@ color: white;
       padding-bottom: 0.00px;
       padding-left: 0.00px;
       background-color: rgba(255, 255, 255, 1);
-      border-bottom-color: rgba(112, 112, 112, 1);
+      border-bottom-color: rgba(112, 112, 112, 0.2);
       border-bottom-style: solid;
       border-bottom-width: 0.20px;
-      border-left-color: rgba(112, 112, 112, 1);
+      border-left-color: rgba(112, 112, 112, 0.2);
       border-left-style: solid;
       border-left-width: 0.20px;
-      border-right-color: rgba(112, 112, 112, 1);
+      border-right-color: rgba(112, 112, 112, 0.2);
       border-right-style: solid;
       border-right-width: 0.20px;
-      border-top-color: rgba(112, 112, 112, 1);
+      border-top-color: rgba(112, 112, 112, 0.2);
       border-top-style: solid;
       border-top-width: 0.20px;
       border-top-left-radius: 13.00px;
       border-top-right-radius: 13.00px;
       border-bottom-left-radius: 13.00px;
       border-bottom-right-radius: 13.00px;
-      -webkit-filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902));
-    filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902));
+      -webkit-filter: drop-shadow(2px 2px 10px rgba(0, 0, 0, 0.1607843137254902));
+    /* filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902)); */
       width: 140.00px;
     height: 109.00px;
     left: 0.00px;
@@ -1850,8 +1854,8 @@ color: white;
     background-color: transparent;
     width: 140.00px;
   height: 109.00px;
-  left: 280.00px;
-  top: 109.00px;
+  left: 230.00px;
+  top: 14.00px;
 
 }
 .ss {
@@ -1927,8 +1931,8 @@ color: white;
     background-color: transparent;
     width: 140.00px;
   height: 109.00px;
-  left: 475.00px;
-  top: 109.00px;
+  left: 430.00px;
+  top: 14.00px;
 
 }
 .dss1 {
@@ -2083,8 +2087,8 @@ color: white;
     background-color: transparent;
     width: 140.00px;
   height: 109.00px;
-  left: 680.00px;
-  top: 109.00px;
+  left: 630.00px;
+  top: 14.00px;
 
 }
 .ec {
@@ -2199,8 +2203,8 @@ color: white;
     background-color: transparent;
     width: 140.00px;
   height: 109.00px;
-  left: 890.00px;
-  top: 109.00px;
+  left: 830.00px;
+  top: 14.00px;
 
 }
 .pv1 {
@@ -2315,8 +2319,8 @@ color: white;
     background-color: transparent;
     width: 140.00px;
   height: 109.00px;
-  left: 1084.00px;
-  top: 110.00px;
+  left: 1030.00px;
+  top: 14.00px;
 
 }
 .pu1 {
@@ -2425,28 +2429,28 @@ color: white;
       padding-bottom: 0.00px;
       padding-left: 0.00px;
       background-color: rgba(255, 255, 255, 1);
-      border-bottom-color: rgba(112, 112, 112, 1);
+      border-bottom-color: rgba(112, 112, 112, 0.2);
       border-bottom-style: solid;
       border-bottom-width: 0.20px;
-      border-left-color: rgba(112, 112, 112, 1);
+      border-left-color: rgba(112, 112, 112, 0.2);
       border-left-style: solid;
       border-left-width: 0.20px;
-      border-right-color: rgba(112, 112, 112, 1);
+      border-right-color: rgba(112, 112, 112, 0.2);
       border-right-style: solid;
       border-right-width: 0.20px;
-      border-top-color: rgba(112, 112, 112, 1);
+      border-top-color: rgba(112, 112, 112, 0.2);
       border-top-style: solid;
       border-top-width: 0.20px;
       border-top-left-radius: 15.00px;
       border-top-right-radius: 15.00px;
       border-bottom-left-radius: 15.00px;
       border-bottom-right-radius: 15.00px;
-      -webkit-filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902));
-    filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902));
+      /* -webkit-filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902)); */
+    /* filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902)); */
       width: 1230.00px;
     height: 212.00px;
-    left: 35.00px;
-    top: 243.00px;
+    left: 0.00px;
+    top: 165.00px;
 
 }
 .ld {
@@ -2538,16 +2542,16 @@ color: white;
       padding-bottom: 0.00px;
       padding-left: 0.00px;
       background-color: rgba(245, 248, 250, 1);
-      border-bottom-color: rgba(112, 112, 112, 1);
+      border-bottom-color: rgba(112, 112, 112, 0.2);
       border-bottom-style: solid;
       border-bottom-width: 0.20px;
-      border-left-color: rgba(112, 112, 112, 1);
+      border-left-color: rgba(112, 112, 112, 0.2);
       border-left-style: solid;
       border-left-width: 0.20px;
-      border-right-color: rgba(112, 112, 112, 1);
+      border-right-color: rgba(112, 112, 112, 0.2);
       border-right-style: solid;
       border-right-width: 0.20px;
-      border-top-color: rgba(112, 112, 112, 1);
+      border-top-color: rgba(112, 112, 112, 0.2);
       border-top-style: solid;
       border-top-width: 0.20px;
       border-top-left-radius: 3.00px;
@@ -2560,7 +2564,7 @@ color: white;
     height: 22.80px;
     left: 100.0px;
     top: -0.10px;
-
+    font-size: 13px;
 }
 .md {
 
@@ -2679,8 +2683,8 @@ color: white;
     background-color: transparent;
     width: 275.00px;
   height: 100.00px;
-  left: 69.00px;
-  top: 259.00px;
+  left: 40.00px;
+  top: 25.00px;
 
 }
 .center {
@@ -2709,8 +2713,8 @@ color: white;
     background-color: transparent;
     width: 286.00px;
   height: 100.00px;
-  left: 384.00px;
-  top: 259.00px;
+  left: 345.00px;
+  top: 25.00px;
 
 }
 .right {
@@ -2739,8 +2743,8 @@ color: white;
     background-color: transparent;
     width: 261.00px;
   height: 100.00px;
-  left: 697.00px;
-  top: 259.00px;
+  left: 655.00px;
+  top: 25.00px;
 
 }
 .right1 {
@@ -2769,8 +2773,8 @@ color: white;
     background-color: transparent;
     width: 278.00px;
   height: 135.00px;
-  left: 1010.00px;
-  top: 259.00px;
+  left: 965.00px;
+  top: 25.00px;
 
 }
 .save0 {
@@ -2800,7 +2804,7 @@ color: white;
     width: 104.00px;
   height: 28.00px;
   left: 610.00px;
-  top: 407.00px;
+  top: 165.00px;
 color:white;
 background-color: blue;
 border-width: 0px;
@@ -2833,7 +2837,7 @@ transform-origin: center;
   width: 104.00px;
 height: 28.00px;
 left: 610.00px;
-top: 407.00px;
+top: 165.00px;
 color:white;
 background-color: blue;
 border-width: 0px;
@@ -2844,6 +2848,12 @@ border-radius: 15px;
   and (min-width: 200px) 
   and (max-width:429px)
    {
+
+
+    .react-datepicker-popper[data-placement^=top] {
+      padding-bottom: 337px !important;
+  }
+
     .featured1 {
         position: absolute;
           box-sizing: border-box;
@@ -2884,7 +2894,7 @@ border-radius: 15px;
         filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902));
           width: 405.00px;
         height: 210.00px;
-        left: 15.00px;
+        left: 3.00px;
         top: 112.00px;
     
     }
@@ -2914,8 +2924,8 @@ border-radius: 15px;
         background-color: transparent;
         width: 125.00px;
       height: 87.00px;
-      left: 25.00px;
-      top: 123.00px;
+      left: 8.00px;
+      top: 9.00px;
   
   }
   .a1 {
@@ -3183,8 +3193,8 @@ border-radius: 15px;
     background-color: transparent;
     width: 125.00px;
   height: 87.00px;
-  left: 156.00px;
-  top: 123.00px;
+  left: 140.00px;
+  top: 9.00px;
 
 }
 .ss {
@@ -3341,8 +3351,8 @@ border-radius: 15px;
     background-color: transparent;
     width: 125.00px;
   height: 87.00px;
-  left: 289.00px;
-  top: 123.00px;
+  left: 272.00px;
+  top: 9.00px;
 
 }
 .dss1 {
@@ -3500,8 +3510,8 @@ border-radius: 15px;
     background-color: transparent;
     width: 125.00px;
   height: 87.00px;
-  left: 25.00px;
-  top: 219.00px;
+  left: 8.00px;
+  top: 110.00px;
 
 }
 .ec {
@@ -3616,8 +3626,8 @@ border-radius: 15px;
     background-color: transparent;
     width: 125.00px;
   height: 87.00px;
-  left: 156.00px;
-  top: 219.00px;
+  left: 140.00px;
+  top: 110.00px;
 
 }
 .pv1 {
@@ -3732,8 +3742,8 @@ border-radius: 15px;
     background-color: transparent;
     width: 125.00px;
   height: 87.00px;
-  left: 289.00px;
-  top: 219.00px;
+  left: 272.00px;
+  top: 110.00px;
 
 }
 .pu1 {
@@ -3864,8 +3874,8 @@ border-radius: 15px;
     filter: drop-shadow(6px 6px 40px rgba(0, 0, 0, 0.1607843137254902));
       width: 405.00px;
     height: 559.00px;
-    left: 15.00px;
-    top: 329.00px;
+    left: 0.00px;
+    top: 215.00px;
 
 }
 .ld {
@@ -3933,8 +3943,8 @@ border-radius: 15px;
       white-space: pre;
       width: 117.00px;
     height: 15.00px;
-    left: 0.00px;
-    top: 8.00px;
+    left: -12.00px;
+    top: -331.00px;
 
 }
 .training {
@@ -3978,7 +3988,7 @@ border-radius: 15px;
       width: 194.80px;
     height: 30.80px;
     left: 138.90px;
-    top: -0.10px;
+    top: -331px;
 
 }
 .md {
@@ -4188,7 +4198,7 @@ border-radius: 15px;
     width: 104.00px;
   height: 28.00px;
   left: 174.00px;
-  top: 897.00px;
+  top: 565.00px;
 
 }
 
@@ -4219,13 +4229,17 @@ transform-origin: center;
   width: 104.00px;
 height: 28.00px;
 left: 174.00px;
-top: 897.00px;
+top: 565.00px;
 
 }
 
 .date{
     left:215px;
 
+}
+
+.dtPickerFld{
+  margin-top: -333px;
 }
 
 .dssreasgn{

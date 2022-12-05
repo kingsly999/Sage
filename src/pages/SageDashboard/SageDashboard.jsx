@@ -11,9 +11,15 @@ export default function SageHome() {
            navigate('/gksage');
           }
         },[]);
+        let user_name = localStorage.getItem('user_name');
     return (
         <div>
             <SageMenu/>
+            <div className="welcomeMsg1">
+                Hello <u><b> {user_name}</b></u>. Welcome to SAGE.
+                <br/>We are working on your customized dashboard.
+                <br/>Meanwhile, Kindly explore the Menu options available for you.
+            </div>
         </div>
     );
 

@@ -7,6 +7,8 @@ import Tabs from './Component/featuredinfo/Tabs';
 import ForgotPassword from './pages/login/ForgotPassword';
 import SageDashboard from './pages/SageDashboard/SageDashboard';
 import 'bootstrap/dist/css/bootstrap.min.css';
+import Table from "./pages/userList/Table";
+import NewUser from './pages/newUser/NewUser';
 
 function App() {
   return (
@@ -21,6 +23,8 @@ function App() {
     <Route exact path="/logout" element={<Login />} />
     <Route exact path="/Requirementt" element={<RequirementList/>}/>
     <Route exact path="/Forgot" element={<ForgotPassword />} />
+    <Route exact path="/userlist" element={<Table />} />
+    <Route exact path="/newUser" element={<NewUser />} />
 
    </Routes>
      </div>
