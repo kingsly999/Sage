@@ -18,7 +18,6 @@ export default function NewUser() {
   const [Role, setRole] = useState("");
   const [department1, setdepartment1] = useState("");
   const [designation1, setdesignation1] = useState("");
-
   const [userid, setUserid] = useState([]);
   const [companies1, setcompanies1] = useState("");
   const [reportingToName, setreportingToName] = useState("");
