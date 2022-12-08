@@ -10,7 +10,7 @@ import axios from "axios";
 import "./table.css";
 import ModeIcon from "@mui/icons-material/Mode";
 import DeleteIcon from "@mui/icons-material/Delete";
-
+import SageMenu from '../../Component/sageNMenu/sageMenu'
 export default function DynamicTable() {
   const [data, setData] = useState([]);
   const navigate = useNavigate();
@@ -35,6 +35,8 @@ export default function DynamicTable() {
       });
   }, []);
   return (
+    <div>
+      <SageMenu/>
     <TableContainer className="f5">
       <Table className="displaytable">
         <TableHead className="thead">
@@ -75,5 +77,6 @@ export default function DynamicTable() {
         </TableBody>
       </Table>
     </TableContainer>
+    </div>
   );
 }

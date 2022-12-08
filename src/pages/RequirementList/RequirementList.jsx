@@ -60,11 +60,12 @@ export default function DataTable() {
   return (
     
     <div>
-      <SageMenu/> 
+      <SageMenu/>
+      <div className='req-top'>Requirement List</div> 
     <div className='reqlst'>   
-    <div >
+    
       <table className='tl'>
-        <thead>
+        <thead className='tableThead'>
           <tr>
           <td>ID</td>
           <td>Lead Stage</td>
@@ -104,6 +105,7 @@ export default function DataTable() {
 })}
         </tbody>
       </table>
+      <div >
     </div>
     </div>
     </div>

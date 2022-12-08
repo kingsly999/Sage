@@ -48,6 +48,14 @@
     border: 1px solid black !important;
 }
 
+
+.navbar-expand-lg .navbar-nav .nav-link{
+    color: white;
+}
+.navbar-nav  .navbar-text{
+    color: white;
+}
+
 /* .nav-tabs{
     border: 1px solid black;
     margin-top: 2px;

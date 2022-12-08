@@ -2895,6 +2895,7 @@ top: 321.00px;
   height: 25.22px;
   left: 1263.00px;
   top: 29.78px;
+  border-width: 0px;
 
 }
 .xbtnp2 {
@@ -2922,7 +2923,7 @@ top: 321.00px;
   height: 20.13px;
   left: 130.00px;
   top: 78.87px;
-
+border-width: 0px;
 }
 .trinfo {
   position: absolute;
@@ -5266,7 +5267,7 @@ background-size: cover;
   width: 14.00px;
 height: 14.00px;
 left: 0.00px;
-top: -7.00px;
+top: -1.00px;
 color: aliceblue;
 }
 

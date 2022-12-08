@@ -3,7 +3,7 @@ import axios from "axios";
 import { useNavigate } from "react-router-dom";
 import "./newUser.css";
 import { Toggle } from "rsuite";
-
+import SageMenu from '../../Component/sageNMenu/sageMenu'
 export default function NewUser() {
   const navigate = useNavigate();
   const [company, setCompany] = useState([]);
@@ -28,6 +28,25 @@ export default function NewUser() {
   const [updbtn, setupdbtn] = useState("");
 
   useEffect(() => {
+    fetch("http://localhost:8082/gktsage/role/get")
+      .then(res => res.json())
+
+      .then(records => {
+        console.log("Records:", records);
+
+        setrole(records);
+      });
+  }, []);
+
+  useEffect(() => {
+    fetch("http://localhost:8082/gktsage/utility/get/company")
+      .then(res => res.json())
+      .then(records => {
+        setcompany(records);
+      });
+  }, []);
+
+  useEffect(() => {
     console.log("windowsss", window.id);
     if (window.id) {
       axios
@@ -49,6 +68,13 @@ export default function NewUser() {
           setlocation1(res.data.location);
           setjoiningDate(res.data.joiningDate);
           setdateofBirth(res.data.dateOfBirth);
+          let usrAsgndRoles = [];
+          res.data.userRoles.map(i => {
+            usrAsgndRoles.push(i.roleCode);
+          })
+          setUsrrole(usrAsgndRoles);
+          debugger;
+          console.log(res.data.userRoles[0].roleCode);
         });
     }
   });
@@ -58,6 +84,7 @@ export default function NewUser() {
       event.target.selectedOptions,
       option => option.value
     );
+    debugger;
     setUsrrole(value);
   };
   let handleChange1 = event => {
@@ -65,24 +92,9 @@ export default function NewUser() {
     console.log(event.target.value);
     setcompanies1(event.target.value);
   };
-  useEffect(() => {
-    fetch("http://localhost:8082/gktsage/utility/get/company")
-      .then(res => res.json())
-      .then(records => {
-        setcompany(records);
-      });
-  }, []);
+  
 
-  useEffect(() => {
-    fetch("http://localhost:8082/gktsage/role/get")
-      .then(res => res.json())
-
-      .then(records => {
-        console.log("Records:", records);
-
-        setrole(records);
-      });
-  }, []);
+  
 
   const handleupdate = async e => {
     let data1 = JSON.stringify({
@@ -162,13 +174,15 @@ export default function NewUser() {
   };
   return (
     <div>
+      <SageMenu/>
+    <div>
       <div className="count">User Creation</div>
       <div className="containerrr"></div>
       <label className="l1">Employee ID</label>
       <input
         className="i1"
         type="text"
-        placeholder="GKT-075"
+        placeholder="GKTXXX"
         value={userid}
         onChange={e => setUserid(e.target.value)}
       />
@@ -178,7 +192,7 @@ export default function NewUser() {
         value={uname}
         className="i2"
         type="text"
-        placeholder="William Smith"
+        
         onChange={e => setUname(e.target.value)}
       />
 
@@ -186,25 +200,24 @@ export default function NewUser() {
       <input
         className="i3"
         type="text"
-        placeholder="Sales Head"
+        
         value={designation1}
         onChange={e => setdesignation1(e.target.value)}
       ></input>
 
-      <label className="l4">Reporting to</label>
-      <input
-        className="i4"
-        type="text"
-        placeholder="GKT-001"
-        value={reportingTo}
-        onChange={e => setreportingTo(e.target.value)}
-      />
+      <label className="l4">User Role</label>
+      <select multiple={true} className="i4" value={usrrole} onChange={handleChange}>
+        {role.map(lead => (
+          <option value={lead.roleCode}> {lead.roleCode}</option>
+        ))}
+      </select>
 
+      
       <label className="l5">Department</label>
       <input
         className="i5"
         type="text"
-        placeholder="IT"
+        
         value={department1}
         onChange={e => setdepartment1(e.target.value)}
       />
@@ -217,12 +230,7 @@ export default function NewUser() {
         ))}
       </select>
 
-      <label className="l7">User Role</label>
-      <select multiple={true} className="i7" onChange={handleChange}>
-        {role.map(lead => (
-          <option value={lead.roleCode}> {lead.roleCode}</option>
-        ))}
-      </select>
+      
 
       <label className="l8">Date of Birth</label>
       <input
@@ -236,16 +244,26 @@ export default function NewUser() {
       <input
         className="i9"
         type="text"
-        placeholder="Bangalore"
+       
         value={location1}
         onChange={e => setlocation1(e.target.value)}
       />
+
+      <label className="l7">Reporting to</label>
+      <input
+        className="i7"
+        type="text"
+        placeholder="GKTXXX"
+        value={reportingTo}
+        onChange={e => setreportingTo(e.target.value)}
+      />
+
 
       <label className="l10">Reporting to Name</label>
       <input
         className="i10"
         type="text"
-        placeholder="Manager Name"
+        
         value={reportingToName}
         onChange={e => setreportingToName(e.target.value)}
       />
@@ -254,7 +272,7 @@ export default function NewUser() {
       <input
         className="i11"
         type="email"
-        placeholder="williams@gmail.com"
+        
         value={email1}
         onChange={e => setemail1(e.target.value)}
       />
@@ -263,7 +281,7 @@ export default function NewUser() {
       <input
         className="i12"
         type="text"
-        placeholder="+91 9876543210"
+        
         value={mobileNo}
         onChange={e => setmobileNo(e.target.value)}
       />
@@ -276,24 +294,24 @@ export default function NewUser() {
         onChange={e => setjoiningDate(e.target.value)}
       />
 
-      <label className="l14">Date of Exit</label>
+      {/* <label className="l14">Date of Exit</label>
       <input
         className="i14"
         type="date"
         value={exit_date}
         onChange={e => setExit_date(e.target.value)}
-      />
+      /> */}
 
       <label className="l15">Password</label>
       <input
         className="i15"
         type="password"
-        placeholder="password"
+        
         value={password}
         onChange={e => setPassword(e.target.value)}
       />
 
-      <label className="l26">Status</label>
+      <label className="l14">Status</label>
       <div className="toggle">
         <Toggle
           size="lg"
@@ -310,6 +328,7 @@ export default function NewUser() {
           Save
         </button>
       )}
+    </div>
     </div>
   );
 }

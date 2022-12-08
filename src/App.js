@@ -9,6 +9,7 @@ import SageDashboard from './pages/SageDashboard/SageDashboard';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Table from "./pages/userList/Table";
 import NewUser from './pages/newUser/NewUser';
+import SalesManagerTable from './pages/RequirementList/SalesManagerTable';
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
     <Route exact path="/Forgot" element={<ForgotPassword />} />
     <Route exact path="/userlist" element={<Table />} />
     <Route exact path="/newUser" element={<NewUser />} />
+    <Route exact path="/ConsentTable" element={<SalesManagerTable/>} />
 
    </Routes>
      </div>

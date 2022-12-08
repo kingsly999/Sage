@@ -1,15 +1,112 @@
 import React, { useState } from "react";
-import { useNavigate } from "react-router-dom";
-import { makeStyles, Theme, createStyles } from "@material-ui/core/styles";
-import Stepper from "@material-ui/core/Stepper";
-import Step from "@material-ui/core/Step";
-import StepLabel from "@material-ui/core/StepLabel";
-import StepContent from "@material-ui/core/StepContent";
-import Button from "@material-ui/core/Button";
-import Paper from "@material-ui/core/Paper";
-import Typography from "@material-ui/core/Typography";
 import axios from "axios";
+import { makeStyles, createStyles } from "@material-ui/core/styles";
+import Grid from "@mui/material/Grid";
+import Box from "@mui/material/Box";
+import { useNavigate } from "react-router-dom";
+import {
+  Typography,
+  Button,
+  Stepper,
+  Step,
+  StepLabel,
+  TextField,
+} from "@material-ui/core";
+import { Link } from "react-router-dom";
 import "./forgotpassword.css";
+import PropTypes from "prop-types";
+import { styled } from "@mui/material/styles";
+import DoneIcon from "@mui/icons-material/Done";
+import EmailIcon from "@mui/icons-material/Email";
+import VpnKeyIcon from "@mui/icons-material/VpnKey";
+import LockResetIcon from "@mui/icons-material/LockReset";
+import StepConnector, {
+  stepConnectorClasses,
+} from "@mui/material/StepConnector";
+
+const ColorlibConnector = styled(StepConnector)(({ theme }) => ({
+  [`&.${stepConnectorClasses.alternativeLabel}`]: {
+    top: 22,
+  },
+  [`&.${stepConnectorClasses.active}`]: {
+    [`& .${stepConnectorClasses.line}`]: {
+      backgroundImage:
+        "linear-gradient( 95deg,rgb(242,113,33) 0%,rgb(233,64,87) 50%,rgb(138,35,135) 100%)",
+    },
+  },
+  [`&.${stepConnectorClasses.completed}`]: {
+    [`& .${stepConnectorClasses.line}`]: {
+      backgroundImage:
+        "linear-gradient( 95deg,rgb(242,113,33) 0%,rgb(233,64,87) 50%,rgb(138,35,135) 100%)",
+    },
+  },
+  [`& .${stepConnectorClasses.line}`]: {
+    height: 6,
+    border: 0,
+    backgroundColor:
+      theme.palette.mode === "dark" ? theme.palette.grey[800] : "#009EEF",
+    borderRadius: 1,
+  },
+}));
+
+const ColorlibStepIconRoot = styled("div")(({ theme, ownerState }) => ({
+  backgroundColor:
+    theme.palette.mode === "dark" ? theme.palette.grey[700] : "#ccc",
+  zIndex: 1,
+  color: "#fff",
+  width: 50,
+  height: 50,
+  display: "flex",
+  borderRadius: "50%",
+  justifyContent: "center",
+  alignItems: "center",
+  ...(ownerState.active && {
+    backgroundImage:
+      "linear-gradient( 136deg, rgb(0, 158, 239) 0%, rgb(0, 158, 239) 50%, rgb(0, 158, 239) 100%)",
+  }),
+  ...(ownerState.completed && {
+    backgroundImage:
+      "linear-gradient( 136deg, rgb(0, 158, 239) 0%, rgb(0, 158, 239) 50%, rgb(0, 158, 239) 100%)",
+  }),
+}));
+
+function ColorlibStepIcon(props) {
+  const { active, completed, className } = props;
+
+  const icons = {
+    1: <EmailIcon />,
+    2: <VpnKeyIcon />,
+    3: <LockResetIcon />,
+    4: <DoneIcon />,
+  };
+
+  return (
+    <ColorlibStepIconRoot
+      ownerState={{ completed, active }}
+      className={className}
+    >
+      {icons[String(props.icon)]}
+    </ColorlibStepIconRoot>
+  );
+}
+
+ColorlibStepIcon.propTypes = {
+  /**
+   * Whether this step is active.
+   * @default false
+   */
+  active: PropTypes.bool,
+  className: PropTypes.string,
+  /**
+   * Mark the step as completed. Is passed to child components.
+   * @default false
+   */
+  completed: PropTypes.bool,
+  /**
+   * The label displayed in the step icon.
+   */
+  icon: PropTypes.node,
+};
 
 const useStyles = makeStyles(theme =>
   createStyles({
@@ -28,79 +125,6 @@ const useStyles = makeStyles(theme =>
     },
   })
 );
-
-function getSteps() {
-  return [
-    <b style={{ color: "#2D62ED" }}>Enter Your Email</b>,
-    <b style={{ color: "#2D62ED" }}>Enter the OTP</b>,
-    <b style={{ color: "#2D62ED" }}>Enter the New Password</b>,
-  ];
-}
-function getStepContent(step) {
-  switch (step) {
-    case 0:
-      return (
-        <form class="emailid">
-          {/* <label>Email</label> */}
-          <input
-            name="email"
-            type="text"
-            id="emailid"
-            placeholder="Email"
-          ></input>
-          <br></br>
-        </form>
-      );
-    case 1: {
-      return (
-        <form class="form-group">
-          {/* <label>OTP</label> */}
-          <input
-            type="text"
-            name="otp"
-            maxLength="4"
-            id="emailid1"
-            // key={index}
-            // value={data}
-            placeholder="Enter the OTP"
-            // onChange={e => handleChange(e.target, index)}
-            // onFocus={e => e.target.select()}
-          ></input>
-          <br></br>
-        </form>
-      );
-    }
-    case 2:
-      return (
-        <form class="form-group">
-          {/* <label>New Password</label> */}
-          <input
-            type="password"
-            id="newpss"
-            name="password"
-            placeholder="New Password"
-            // value={input.password}
-            // onChange={onInputChange}
-            // onBlur={validateInput}
-          ></input>
-          <br></br>
-          {/* <label>Confirm Password</label> */}
-          <input
-            // pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2, 3}$"
-            type="password"
-            id="conpss"
-            name="password"
-            placeholder="Confirm Password"
-            // value={input.password}
-            // onChange={onInputChange}
-            // onBlur={validateInput}
-          ></input>
-        </form>
-      );
-    default:
-      return "Unknown step";
-  }
-}
 export default function ForgotPassword() {
   const [otp, setOtp] = useState(new Array(4).fill(""));
   const navigate = useNavigate();
@@ -117,15 +141,8 @@ export default function ForgotPassword() {
   const classes = useStyles();
   const [activeStep, setActiveStep] = React.useState(0);
   const steps = getSteps();
-
-  // const handleSendOtp = () => {
-  //   setActiveStep(prevActiveStep => prevActiveStep + 1);
-  // };
-  // const handleSubmit = () => {
-  //   setActiveStep(prevActiveStep => prevActiveStep + 2);
-  // };
   const handleNext = async () => {
-    if (activeStep === steps.length - 2) {
+    if (activeStep === steps.length - 3) {
       console.log("submit");
       let emailid12 = document.getElementById("emailid1").value;
       let emid = localStorage.getItem("emailid");
@@ -137,22 +154,24 @@ export default function ForgotPassword() {
         otp: emailid12,
       });
       let res = await axios.post(
-        `${window.baseUrl}user/verifyOTP`,
+        "http://localhost:8082/gktsage/user/verifyOTP",
         data,
         config,
         emid
       );
       if (res.status === 200) {
+        document.getElementById("emailid1").value = "";
         setActiveStep(prevActiveStep => prevActiveStep + 1);
       }
-    } else if (activeStep === steps.length - 1) {
+    } else if (activeStep === steps.length - 2) {
       console.log("finish");
       let newpass = document.getElementById("newpss").value;
       let conpass = document.getElementById("conpss").value;
       let emid1 = localStorage.getItem("emailid");
 
       if (newpass === conpass) {
-        // setActiveStep(prevActiveStep => prevActiveStep + 1);
+        console.log("current step "+{activeStep}+"\tMoving to: "+(activeStep+1));
+        setActiveStep(prevActiveStep => prevActiveStep + 1);
         console.log("password match");
         let jspass = JSON.stringify({
           changePassword: newpass,
@@ -161,31 +180,19 @@ export default function ForgotPassword() {
         const config = {
           headers: { "Content-Type": "application/json" },
         };
-        
         let res = await axios.put(
-          `${window.baseUrl}user/changePassword`,
+          "http://localhost:8082/gktsage/user/changePassword",
 
           jspass,
           config
         );
-        console.log("res");
-        console.log(res);
-        
         if (res.status === 200) {
           setActiveStep(prevActiveStep => prevActiveStep + 1);
-          alert("password changed successfully");
-          navigate("/gksage");
+          document.getElementById("forgotPgImg").className = "confirm";
           console.log("put success");
-        }else if(res.status === 400){
-          setActiveStep(prevActiveStep => prevActiveStep + 1);
-          alert("Current password is same as previous");
-          navigate("/gksage");
-         
-        } 
-        else {
+        } else {
           console.log("not put");
         }
-      
       } else {
         console.log("wrong");
         alert("Password didn't match");
@@ -202,7 +209,7 @@ export default function ForgotPassword() {
         headers: { "Content-Type": "application/json" },
       };
       let res = await axios.post(
-        `${window.baseUrl}user/generateOTP`,
+        "http://localhost:8082/gktsage/user/generateOTP",
         data,
         config
       );
@@ -211,6 +218,7 @@ export default function ForgotPassword() {
         console.log("correct");
 
         // next step put
+        document.getElementById("emailid").value = "";
         setActiveStep(prevActiveStep => prevActiveStep + 1);
       }
       console.log("next");
@@ -222,8 +230,7 @@ export default function ForgotPassword() {
   };
 
   const handleReset = () => {
-    // setActiveStep(0);
-    navigate("/gksage");
+    navigate("/");
   };
   const resend = () => {
     let email = document.getElementById("emailid").value;
@@ -236,7 +243,7 @@ export default function ForgotPassword() {
       headers: { "Content-Type": "application/json" },
     };
     let res = axios.post(
-      `${window.baseUrl}user/generateOTP`,
+      "http://localhost:8082/gktsage/user/generateOTP",
       data,
       config
     );
@@ -248,60 +255,141 @@ export default function ForgotPassword() {
       setActiveStep(prevActiveStep => prevActiveStep + 1);
     }
   };
+
+  function getSteps() {
+    return [
+      <b style={{ color: "#009EEF" }}>Submit Email</b>,
+      <b style={{ color: "#009EEF" }}>Verify OTP</b>,
+      <b style={{ color: "#009EEF" }}>Reset Password</b>,
+      <b style={{ color: "#009EEF" }}>Confirmation</b>,
+    ];
+  }
+  function getStepContent(step) {
+    switch (step) {
+      case 0:
+        return (
+          
+          <form class="emailid">
+            <label className="labes">Enter Your Email</label>
+            <TextField
+              className="texto"
+              name="email"
+              variant="outlined"
+              type="text"
+              id="emailid"
+              // placeholder="Enter your Email"
+        
+            ></TextField>
+          </form>
+        );
+      case 1: {
+        return (
+          <form class="form-group">
+            <label className="labes">Enter Your OTP</label>
+            <TextField
+              className="texto"
+              type="text"
+              name="otp"
+              maxLength="4"
+              id="emailid1"
+              variant="outlined"
+              onChange={e => handleChange(step)}
+            ></TextField>
+            <br></br>
+          </form>
+        );
+      }
+      case 2:
+        return (
+          <form class="form-group">
+            <label className="labes">New Password</label>
+            <TextField
+              className="texto"
+              type="password"
+              id="newpss"
+              name="password"
+              variant="outlined"
+              
+            ></TextField>
+            <br></br>
+            <br></br>
+            <label className="labes1">Confirm Password</label>
+            <TextField
+              className="texto"
+              type="password"
+              id="conpss"
+              name="password"
+              variant="outlined"
+          
+            ></TextField>
+          </form>
+        );
+    }
+  }
+
   return (
-    <div className={classes.root}>
-      <h3 className="vh3">
-        Reset Password -{" "}
-        <a className="backlog" href="/gksage">
-          Back to Sage Login
-        </a>
-      </h3>
-
-      <Stepper activeStep={activeStep} orientation="vertical">
-        {steps.map((label, index) => (
-          <Step key={label}>
-            <StepLabel>{label}</StepLabel>
-            <StepContent>
-              <Typography>{getStepContent(index)}</Typography>
-              <div className={classes.actionsContainer}>
-                <div>
-                  {/* <Button onClick={resend}>resend OTP</Button> */}
-                  {/* <Button
-                    disabled={activeStep === 0}
-                    onClick={handleBack}
-                    className={classes.button}
-                  >
-                    Back
-                  </Button> */}
-
-                  <Button
-                    variant="contained"
-                    color="primary"
-                    onClick={handleNext}
-                    className={classes.button}
-                  >
-                    {activeStep === steps.length - 1
-                      ? "Update Password"
-                      : activeStep === steps.length - 2
-                      ? "Verify OTP"
-                      : "Send OTP"}
-
-                    {/* {activeStep === steps.length - 2 ? "Next" : "Submit"} */}
-                  </Button>
-                </div>
-              </div>
-            </StepContent>
-          </Step>
-        ))}
-      </Stepper>
-      {activeStep === steps.length && (
-        <Paper square elevation={0} className={classes.resetContainer}>
-          <Typography>The Password has been Changed</Typography>
-          <Button onClick={handleReset} className={classes.button}>
-            Back to Login
-          </Button>
-        </Paper>
-      )}
-    </div>
+    <Grid container>
+      <Grid item columns={{ xs: 4, md: 12 }}>
+        <div className="forgot" id="forgotPgImg"></div>
+      </Grid>
+      <Grid item columns={{ xs: 4, md: 12 }}>
+        <div className="spacing"></div>
+        <h3 className="fyp">Forgot </h3>
+        <h3 className="fyp1">Your Password?</h3>
+        <Stepper
+          className="steppo"
+          alternativeLabel
+          activeStep={activeStep}
+          StepConnector={ColorlibConnector}
+        >
+          {steps.map(label => (
+            <Step key={label}>
+              <StepLabel StepIconComponent={ColorlibStepIcon}>
+                {label}
+              </StepLabel>
+              <div></div>
+            </Step>
+          ))}
+        </Stepper>
+        {activeStep === steps.length ? (
+          <React.Fragment>
+            <Typography sx={{ mt: 2, mb: 1 }}>
+              <h5> The Password has been Changed </h5>
+              <br></br>
+              <h5> Successfully</h5>
+            </Typography>
+            <Box sx={{ display: "flex", flexDirection: "row", pt: 2 }}>
+              <Box sx={{ flex: "1 1 auto" }} />
+              <Button variant="contained" color="primary" onClick={handleReset}>
+                Back to Login
+              </Button>
+            </Box>
+          </React.Fragment>
+        ) : (
+          <React.Fragment>
+            <Typography>{getStepContent(activeStep)}</Typography>
+            <Box sx={{ display: "flex", flexDirection: "row", pt: 2 }}>
+              <Button
+                variant="contained"
+                color="primary"
+                onClick={handleNext}
+                className={classes.button}
+              >
+                {activeStep === steps.length - 2
+                  ? "Update Password"
+                  : activeStep === steps.length - 3
+                  ? "Verify OTP"
+                  : "Send OTP"}
+              </Button>
+            </Box>
+            <br></br>
+            <h6 className="linked">
+              back to
+              <Link to={"/gksage"}> Login?</Link>
+            </h6>
+          </React.Fragment>
+        )}
+      </Grid>
+    </Grid>
   );
 }

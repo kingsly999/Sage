@@ -1,0 +1,18 @@
+.po-logo{
+    height: 75vmin;
+    width: 40vw;
+    margin-right: 20vw;
+    margin-top: 6vh;
+    margin-left: 100px;
+}
+.mb-4{
+    font-weight: 700;
+    font-size: large;
+}
+
+@media screen and (min-width:1920px){
+    .card{
+        margin-top: 5rem !important;
+        margin-right: 2rem !important;
+    }
+}

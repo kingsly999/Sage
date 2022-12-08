@@ -33,6 +33,11 @@ import ThumbDownIcon from '@mui/icons-material/ThumbDown';
 import { red } from '@mui/material/colors';
 import CircularProgress from '@mui/material/CircularProgress';
 import "/node_modules/flag-icons/css/flag-icons.min.css";
+import poimage from "./poimage.png";
+import { Container,Row,Col,Form,Button } from "react-bootstrap";
+import './po.css';
+import invc from "./invc.png";
+import './invoice.css';
 
 
 const AntSwitch = styled(Switch)(({ theme }) => ({
@@ -152,6 +157,7 @@ export default function BasicTabs() {
     var delspc = delivery_spoc.split(',');
     const user_authority = localStorage.getItem('user_authority');
     const[user,setUser] = useState("");
+    const[read,setRead] = useState(false);
     
     useEffect(() => {
       axios
@@ -174,7 +180,7 @@ export default function BasicTabs() {
 
     
         useEffect(() => {
-          if(user_authority == 5){
+          if(user_authority == 5 ){
            
           
   
@@ -197,7 +203,7 @@ export default function BasicTabs() {
            setTechnology(res.data.technology);
            setCourse_name(res.data.coursename);
            setAltTech(res.data.altTech);
-      
+            setUser(res.data.salesSpocName);
 
           
          })  
@@ -355,6 +361,124 @@ export default function BasicTabs() {
               }
             
   } 
+  else if( user_authority == 3){
+           
+          
+  
+    setUser(localStorage.getItem('user_name'));
+   
+  if(window.Id != null){
+  axios
+ .get(`${window.baseUrl}requirement/getReq/`+window.Id)
+ .then((res) => {
+  var dels = res.data.deliverySpocId+','+res.data.deliverySpocName;
+  setLead_generation(res.data.leadstage);
+   setMode_of_delivery(res.data.modeOfDelivery);
+   setTotal_participant(res.data.noOfParticipants);
+   setCustomer_name(res.data.customerName);
+   setReqMonth(new Date(res.data.month));
+   setTrianing_duration(res.data.trainingDuration);
+   setCompany(res.data.company);
+   setCourse_code(res.data.coursecode);
+   setDelivery_spoc(dels);
+   setTechnology(res.data.technology);
+   setCourse_name(res.data.coursename);
+   setAltTech(res.data.altTech);
+   setUser(res.data.salesSpocName);
+
+  
+ })  
+ axios
+          .get(`${window.baseUrl}getDeliveryData/${window.Id}`)
+          .then((res) => {
+            
+            if(res.data != ''){
+              setCheckDeliveryExpense("Update");
+            setRowsData(res.data);
+            setPropRowsData(res.data);
+            }
+            
+          })
+          .catch((error) => {
+          console.log(error);
+          }); 
+          
+          axios.get(`${window.baseUrl}getTrainingByReq/${window.Id}`)
+          .then((res)=>{
+            
+            if(res.data != ''){
+              var train = res.data.trainerId+','+res.data.trainerName;
+            setPre_month(new Date(res.data.month));
+            setPrecourseCode(res.data.courseCode);
+            setPrecourseName(res.data.courseName);
+            setPrelocation(res.data.trainingLocation);
+            setChecktechcall(res.data.techCall);
+            settrainer_id(train);
+            setTrainerName(res.data.trainerName);
+            setDays(res.data.numberOfTrainingDays);
+            setPropTotalDays(res.data.numberOfTrainingDays);
+            setPropTotalParticipants(res.data.totalParticipants);
+            setCheckTraining("Update");
+            setPreTotalParticipants(res.data.totalParticipants);
+            console.log(train);
+            console.log(res.data.trainerId);    
+            }
+            
+          });
+
+          axios.get(`${window.baseUrl}Flags/get/${window.Id}`)
+          .then((res)=>{
+            if(res.data.flagId != null){  
+              setCheckFlags("Update");
+            console.log(res.data);
+            setCheckAccom(res.data.accomodation);
+            setCheckPerDiem(res.data.perDiem);
+            setCheckTravel(res.data.travel);
+            setCheckVenue(res.data.venue);
+            setCheckVisa(res.data.visa);
+            setChecklocalCharges(res.data.localCharges);
+            setBufferEur(res.data.buffEUR);
+            setBufferSgd(res.data.buffSGD);
+            setBufferUsd(res.data.buffUSD);
+            setPropUsd(res.data.usd);
+            setPropSgd(res.data.sgd);
+            setPropEur(res.data.eur);
+            setPropBuffUsd(res.data.buffUSD);
+            setPropBuffSgd(res.data.buffSGD);
+            setPropBuffEur(res.data.buffEUR);
+            setPropTravel(res.data.travel);
+            setPropAccom(res.data.accomodation);
+            setPropPerdiem(res.data.perDiem);
+            setPropLocalCharges(res.data.localCharges);
+            setPropVenue(res.data.venue);
+            setPropVisa(res.data.visa);
+            }
+          })
+
+          axios.get(`${window.baseUrl}proposal/findProposal/reqId/${window.Id}`)
+                  .then(res => {
+                    if(res.data){
+                      console.log(res.data);  
+                    setCostPerDay(res.data.costPerDay);
+                    settotalOrderValue(res.data.totalOrderValue);  
+                    setRemarketPercent(res.data.reMarketerPercent);
+                    setRemarketer(res.data.reMarketerValue);
+                    setContingencyPercent(res.data.contingencyPercent);
+                    setContingency(res.data.contingencyValue);
+                    setRevenue(res.data.gkRevenue);
+                    setGrossProfitPercent(res.data.grossProfitPercent);
+                    totalExpense = res.data.totalExpense;
+                    setPropRemarks(res.data.salesSpocRemarks);
+                    setRead(true);
+                    setPropManagerRemarks(res.data.salesManagerRemarks);
+                    }
+                  })
+
+          
+
+}
+
+  }
 },[]);
 
 
@@ -581,10 +705,10 @@ export default function BasicTabs() {
     let value1;
     window.dict = {};
 
-    function abc(){
+    function calculateExpense(){
      window.sum=0; 
      for(let key in window.dict){
-       window.sum = window.sum + (window.dict[key] === undefined?0:window.dict[key])
+       window.sum = Number((window.sum + Number((window.dict[key] === undefined?0:window.dict[key]))).toFixed(2));
      }
    }
 
@@ -647,24 +771,24 @@ export default function BasicTabs() {
     if(cost_des === "per pax"){
       value1 = value1 * pax;
       window.dict[deliveryExpenseHead] = value1;
-      abc();  
+      calculateExpense();  
       return (value1);
     }
     else if(cost_des === "per day"){
       value1 = value1 * days;
       window.dict[deliveryExpenseHead] = value1;
-      abc();  
+      calculateExpense();  
       return value1;
     }
     else if(cost_des === "per pax per day" ){
       value1 = value1 * days * days;
       window.dict[deliveryExpenseHead] = value1;
-      abc();  
+      calculateExpense();  
       return (value1);  
     }
     else if(cost_des === "per training" ){
       window.dict[deliveryExpenseHead] = value1;
-      abc();  
+      calculateExpense();  
       return (value1);  
     }
   }
@@ -842,6 +966,10 @@ export default function BasicTabs() {
     formData.append("reqList" , reqdata);
     formData.append("reqId",window.Id);
 
+    let form = new FormData();
+    form.append("reqId" , window.Id);
+    form.append("totalExpense",window.sum);
+    // const con = {'Content-Type' :  'multipart/form-data'}
   
     try {
       const config = {
@@ -868,9 +996,10 @@ export default function BasicTabs() {
         console.log("checkDeliveryExpense"+checkDeliveryExpense);
         res1 =  axios.put(`${window.baseUrl}updateDeliveryData`,formData);
       }
-      else{
+      else{ 
         res1 =  axios.post(`${window.baseUrl}postDeliveryData/`,formData);
       }
+      let res4 = axios.post(`${window.baseUrl}preConformation/emailNotify`,form);
     
     }
     catch(err){
@@ -931,6 +1060,9 @@ const[propVisa,setPropVisa] = useState("");
 const[propVenue,setPropVenue] = useState("");
 const[propRowsData,setPropRowsData] = useState([]);
 const[grossProfitPercent,setGrossProfitPercent] = useState(0);
+const[error,setError] = useState(false);
+const[propRemarks,setPropRemarks] = useState("");
+const[propManagerRemarks,setPropManagerRemarks] = useState("");
 
 
 
@@ -984,6 +1116,7 @@ useEffect(()=> {
 },[]);
 
 let propHandleSubmit = async(e) => {
+  
   let prop_data = JSON.stringify({
     reqId : window.Id,
     costPerDay : costPerDay,
@@ -995,24 +1128,144 @@ let propHandleSubmit = async(e) => {
     contingencyValue : contingency,
     gkRevenue : revenue,  
     grossProfitPercent : grossProfitPercent.toFixed(2),
+    salesSpocRemarks : propRemarks
   });
-
-  try {
-    const config = {
-      headers : {'Content-Type' :  'application/json'}
+  const config = {
+    headers : {'Content-Type' :  'application/json'}
+}
+  if(grossProfitPercent <= 20){
+    if(propRemarks.length == 0){
+    setError(true);
+    console.log("Inside Remarks ");
+    console.log(error);
   }
-  let prop = await axios.post(`${window.baseUrl}proposal/addproposal`,prop_data,config);
-  console.log(prop);
-  if(prop.status === 200){
-    alert("Proposal added successfully");
-    navigate("/Requirementt");
-  }
+  else{
+    try {
+      let prop = await axios.post(`${window.baseUrl}proposal/addproposal`,prop_data,config);
+      console.log(prop);
+      if(prop.status === 200){
+        alert("Proposal added successfully");
+        navigate("/Requirementt");
+      }
+    }catch(err){
+      alert(err.message);
+    }
 
-}catch(err){
-  alert(err.message);
+  }
+  }
+    if(grossProfitPercent > 20) {
+      try {
+        
+      let prop = await axios.post(`${window.baseUrl}proposal/addproposal`,prop_data,config);
+      console.log(prop);
+      if(prop.status === 200){
+        alert("Proposal added successfully");
+        navigate("/Requirementt");
+      }
+    
+    }catch(err){
+      alert(err.message);
+    }
+    
+  }
+ 
+
 }
 
+let handleApprove = async(e) => {
+  if(propManagerRemarks.length == 0 ){
+    setError(true);
+  }
+  else{
+  let form = new FormData();
+  form.append('consentStatus' , true);
+  form.append('reqId' , window.Id);
+  form.append('remarks',propManagerRemarks);
+  try{
+    
+  let app = await axios.post(`${window.baseUrl}requirement/action/consentStatus`,form);
+  if(app.status === 200){
+    alert("Proposal Approved");
+    navigate("/ConsentTable");
+  }
+  }
+  catch(err){
+    alert(err.message);
+  }
 }
+}
+let handleReject = async(e) => {
+  if(propManagerRemarks.length == 0 ){
+    // debugger;
+    setError(true);
+  }
+  else{
+  let form = new FormData();
+  form.append('consentStatus' , false);
+  form.append('reqId' , window.Id);
+  form.append('remarks',propManagerRemarks);
+  try{
+    
+  let app = await axios.post(`${window.baseUrl}requirement/action/consentStatus`,form);
+
+  }
+  catch(err){
+    alert("proposal Rejected");
+    navigate("/ConsentTable");
+  }
+}
+}
+
+
+
+const[po_numbers,setpo_numbers]=useState();
+   const[po_values,setpo_values]=useState();
+   const[file_uploads,setfile_uploads]=useState('');
+   const[fileName,setFileName] = useState('');
+  //  const[fileupload,setfileupload]=useState([]);
+   
+   let  windowrepo = "GKTSAGE_Repo/PO UPDATE"
+   const[id,setId] = useState("");
+   const uploadFile = event => {
+   console.log(event.target.files[0]);
+   setfile_uploads(event.target.files[0]);
+   setFileName(event.target.files[0].name);
+} 
+   const[poDoc,setpoDoc] = useState([]);
+   let handlePoSubmit=async(e)=>{
+   e.preventDefault();
+   let data = JSON.stringify({
+   reqId: window.Id,
+   poValue:po_values,
+   poDocName : fileName
+      });
+    
+
+    try{
+      const config={
+        headers :{'Content-Type':'multipart/form-data'}
+       }
+       const  formData = new FormData();
+       formData.append("PO",data);
+       formData.append("poDoc",file_uploads);
+      //  formData1.append("filename","check");
+      //  formData1.append("filepath",windowrepo);
+
+       let res = axios.post("http://localhost:8082/gktsage/purchaseOrder/storePO",formData,config)
+      //  let res1 = axios.post("http://localhost:8083/gktsage/oneDrive/upload",formData1,config)
+
+        if(res.status==200 && res1.status){
+        alert("po updated successfully");
+        window.location.reload(false);
+      }
+      else{
+        alert("some error occured");
+      }
+     }
+     catch(err){
+      console.log(err);
+     }
+   };
 
 
 
@@ -1027,8 +1280,8 @@ let propHandleSubmit = async(e) => {
           <Tab className="requirementtab" label="Requirement" {...a11yProps(0)} />
           <Tab className="preconfirmationtab" label="Pre-Confirmation" {...a11yProps(1)} />
           <Tab className="proposaltab" label="Proposal" {...a11yProps(2)} />
-          <Tab className="invoicetab" label="Invoice-Upload" {...a11yProps(3)} />
-          <Tab className="poupdatetab" label="Po-update" {...a11yProps(4)} />
+          <Tab className="invoicetab " label="Po-update" {...a11yProps(3)} />
+          <Tab className="poupdatetab" label="Invoice-Upload" {...a11yProps(4)} />
         </Tabs>
       </div>
 
@@ -1345,21 +1598,7 @@ let propHandleSubmit = async(e) => {
 
         <div className='month'>
           <label className="month1">Month</label>
-          {/* <select  className="month2" required value={pre_month} onChange={e => {setPre_month(e.target.value)}}>
-            <option></option>
-            <option>January</option>
-            <option>Febraury</option>
-            <option>March</option>
-            <option>April</option>
-            <option>May</option>
-            <option>June</option>
-            <option>July</option>
-            <option>August</option>
-            <option>September</option>
-            <option>October</option>
-            <option>November</option>
-            <option>December</option>
-          </select> */}
+          
           <DatePicker
                 className="dates dtPickerFld"
                 selected={pre_month}
@@ -1578,7 +1817,7 @@ let propHandleSubmit = async(e) => {
 
       <TabPanel value={value} index={2}>
        
-      <div className="proposal">
+      { user_authority == 6 ? null : <div className="proposal">
       {/* prop1 */}
       <div className='containerprop0'> 
          <div className="formprop31">
@@ -1824,22 +2063,126 @@ let propHandleSubmit = async(e) => {
        <div className="gkprop">GK Revenue</div>
        <div>
        <input className="gkprop1" readOnly value={revenue}></input>
+       <input className="gkprop2" readOnly value={grossProfitPercent}></input>
        <div className="currency2"><CurrencyRupeeIcon/></div>
        </div>
-       <div className="progress"><CircularProgress/></div>
+       <div className="remarks">
+        <label className="lab1">Remarks</label>
+        <textarea className="txt1"  value={propRemarks} readOnly={read} onChange = {e => {setPropRemarks(e.target.value)}}></textarea>
+        {error && propRemarks.length==0 ? <label className="err">This field is required</label> : "" }
+
+      </div>
+      {user_authority == 3 ?<div className="remarks1">
+        <label className="lab1">Manager Remarks</label>
+        <textarea className="txt2"  value={propManagerRemarks} onChange = {e => {setPropManagerRemarks(e.target.value)}}></textarea>
+        {error && propManagerRemarks.length==0 ? <label className="err">This field is required</label> : "" }
+
+      </div> : null}
+       {/* <div className="progress"><CircularProgress/></div> */}
        <div className="progress1">
-       <div className="prop1"><ThumbUpIcon color="success"/></div>
-       <div className="prop2"><ThumbDownIcon sx={{color:red[500]}}/></div></div>
+       {/* <div className="prop1"><ThumbUpIcon color="success"/></div> */}
+       {/* <div className="prop2"><ThumbDownIcon sx={{color:red[500]}}/></div> */}
+       </div>
        {user_authority == 5 ?<div>
         <button type="submit" className="saveprop" onClick={e => {propHandleSubmit()}}>SAVE</button>
+      </div> : null}
+      {user_authority == 3 ?<div>
+        <button type="submit" className="saveprop1" onClick={e => {handleApprove()}} >Approve</button>
+        <button type="submit" className="saveprop2" onClick={e => {handleReject()}} >Reject</button>
       </div> : null}
        {/* <button className="saveprop">SAVE</button> */}
        </div>
        </div>
+}
 
 
       </TabPanel>
+      <TabPanel value={value} index={4}>
+      <body>
+ < Container fluid>
+   <div className="row">
+    {/* col-1 */}
+    <div className="col-lg-8">
+        <img className="invc-logo" src={invc}></img>
+    </div>
+    {/* col-2 */}
+    <div className=" card col-lg-2 align-self-center">
+        <Row>
+            <Col className="mb-4" >
+            <label>Invoice Update</label>
+            </Col>
+        </Row>
+        <Row>
+            <Col>
+              <Form>
+                <Form.Group className="mb-3">
+                    <Form.Label >Invoice Number</Form.Label>
+                    <Form.Control type="number" className="form-control"></Form.Control>
+                </Form.Group>
+                <Form.Group className="mb-3">
+                    <Form.Label>Invoice Amount</Form.Label>
+                    <Form.Control type="number" className="form-control"></Form.Control>
+                </Form.Group>
+                <Button type="submit">SUBMIT</Button>
+              </Form>
+            </Col>
+        </Row>
+      </div>
+    </div>
+   </Container>
+   </body>
+
+      </TabPanel>
+      <TabPanel value={value} index={3}>
+      <main >
+        <div className="card lg-h-100" style={{marginTop : 2.5 + 'rem', width : 108 +'%', marginLeft : 3 +'%'}} >
+        < Container fluid>
+          <div className="row">
+           {/* col-1 */}
+            <div className="col-lg-8">
+               <img className="po-logo" src={poimage}></img>
+            </div>
+           {/* col-2 */}
+            <div className=" card col-lg-3 align-self-center">
+               <Row>
+                   <Col className="mb-4" >
+                   <label>REQUIREMENT CLOSURE</label>
+                   </Col>
+               </Row>
+
+               <Row>
+                   <Col>
+                     <Form>
+
+                       <Form.Group className="mb-3">
+                           <Form.Label >PO Number</Form.Label>
+                           <Form.Control type="text" className="form-control" value={po_numbers} required onChange={(e)=>setpo_numbers(e.target.value)}></Form.Control>
+                       </Form.Group>
+
+                       <Form.Group className="mb-3">
+                           <Form.Label >PO Value</Form.Label>
+                           <Form.Control type="number" className="form-control" value={po_values} required onChange={(e)=>setpo_values(e.target.value)}></Form.Control>
+                       </Form.Group>
+
+                       <Form.Group className="mb-3">
+                           <Form.Label>File Upload</Form.Label>
+                           <Form.Control type="file" className="form-control"    required onChange={(e)=> {uploadFile(e)}}></Form.Control>
+                           
+                       </Form.Group>
+
+                       <Button type="submit" onClick={handlePoSubmit}>SUBMIT</Button>
+
+                     </Form>
+                   </Col>
+               </Row>
+              </div>
+          </div>
+        </Container>
+        </div>
+        </main>
+      </TabPanel>
     </Box>
     </div>
+      
   );
     }
