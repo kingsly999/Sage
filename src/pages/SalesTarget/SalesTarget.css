@@ -1,0 +1,61 @@
+.cardcontent0{
+    margin: 0px 10px ;
+    background-image: url('./Archer.png');
+    background-repeat: no-repeat;
+    background-size:contain;
+    /* background-position: left; */
+    border: none;
+/* padding-left: 100px; */
+    max-width: 200px;
+    height: 200px !important;
+}
+
+#cardcontent1{
+    margin: 50px 10px ;
+    background-color:#ccf4ef ;
+    border-radius: 10px;
+    max-width: 200px;
+    border: 2px solid #67ddc7;
+}
+
+#cardcontent1 #title1{
+    color:#227f6e;
+    margin: 8%;
+background-color: #67ddc7;
+}
+
+#cardcontent2{
+    margin: 50px 10px;
+    border-radius: 10px;
+    border: 2px solid #cabefc;
+    max-width: 200px;
+background-color: #e7e3f6;
+
+
+}
+
+#cardcontent2 #title2{
+    color:#9f86fa;
+    margin: 8%;
+background-color:#cabefc;
+}
+
+#cardcontent3{
+    margin: 50px 10px ;
+    border-radius: 10px;
+    border: 2px solid #b088b9;
+    max-width: 200px;
+background-color: #e6bcef;
+
+
+}
+
+#cardcontent3 #title3{
+    color:#b088b9;
+    margin: 8%;
+background-color:#eee4f1;
+}
+
+.ag-header-cell-label{
+    justify-content: center;
+}

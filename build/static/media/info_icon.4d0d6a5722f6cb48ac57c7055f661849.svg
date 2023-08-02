@@ -1,0 +1,7 @@
+<svg id="Group_2232" data-name="Group 2232" xmlns="http://www.w3.org/2000/svg" width="29" height="29" viewBox="0 0 29 29">
+  <path id="Icon_awesome-info" data-name="Icon awesome-info" d="M.807,15.508h.807V10.227H.807A.772.772,0,0,1,0,9.5V7.75a.772.772,0,0,1,.807-.731h4.52a.772.772,0,0,1,.807.731v7.758h.807a.772.772,0,0,1,.807.731v1.746a.772.772,0,0,1-.807.731H.807A.772.772,0,0,1,0,17.986V16.239A.772.772,0,0,1,.807,15.508ZM3.874,0A2.779,2.779,0,0,0,.969,2.632,2.779,2.779,0,0,0,3.874,5.264,2.779,2.779,0,0,0,6.78,2.632,2.779,2.779,0,0,0,3.874,0Z" transform="translate(10.625 5.555)"/>
+  <g id="Ellipse_255" data-name="Ellipse 255" fill="rgba(255,255,255,0)" stroke="#000" stroke-width="1">
+    <circle cx="14.5" cy="14.5" r="14.5" stroke="none"/>
+    <circle cx="14.5" cy="14.5" r="14" fill="none"/>
+  </g>
+</svg>

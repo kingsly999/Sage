@@ -1,11 +1,27 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "name": "GKT Sage",
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "display": "standalone",
+  "scope": "http://digital.globalknowledgetech/",
+  "start_url": "http://digital.globalknowledgetech.com:8180/",
+  "prefer_related_applications" : true,
   "icons": [
     {
+      "src": "maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
       "src": "favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
+      "sizes": "48x48",
       "type": "image/x-icon"
+    },
+    {
+      "src": "sagetxtblack.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
     },
     {
       "src": "logo192.png",
@@ -18,8 +34,11 @@
       "sizes": "512x512"
     }
   ],
-  "start_url": ".",
-  "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "protocol_handlers": [
+    {
+      "protocol": "digital.globalknowledgetech.com",
+      "url": "http://digital.globalknowledgetech.com:8180/"
+    }
+  ]
 }
+

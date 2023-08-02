@@ -1,0 +1,16 @@
+.col-gap{
+    column-gap:15px;
+    justify-content: center;
+}
+.cnn{
+    width:fit-content;
+}
+.input-group-text{
+    font-size: xx-small;
+}
+h7{
+    margin-left: -10px;
+}
+.fs{
+    font-size: small;
+}

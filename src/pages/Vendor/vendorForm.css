@@ -1,0 +1,255 @@
+.boxshdow2{
+    box-shadow: 0px 0px 3px 0px black;
+    padding: 5px;
+    border-radius: 10px;
+}
+.column-gap{
+    column-gap:5px;
+    justify-content:center
+}
+
+.column-width{
+    column-gap:5px;
+    justify-content:center;
+}
+.thTxtLeft{
+    text-align: left !important;
+}
+.inptTxtWdth{
+    width:100%;
+}
+.heightaln{
+    margin-top: 10px;
+}
+
+.regform{
+    margin-left: 10%;
+}
+
+.profileicon{
+    border-radius:8px;
+}
+
+.addfile{
+    border-radius:8px;
+    width: 120%;
+    height: 20%;
+}
+
+.vendor{
+    width: 100%;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.vendor1{
+   
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.venButton{
+    background-color: blue;
+    color: white;
+    border-width: 0px;
+}
+
+/* Adding the above css newly on 14-dec-2022 */
+.form-container{
+    display: flex;
+    width: 95%;
+    height: 50%;
+    margin-left: 2%;
+    margin-top: 2%;
+    /* border-radius: 5%; */
+    
+}
+
+.details-container{
+    flex: 5;
+    display: flex;
+    position: relative;
+    margin-right: 1%;
+    border-radius: 10px;
+    box-shadow:0px 0px  5px black;
+    padding: 3%;
+}
+    
+
+.files-container{
+    /* background-color: gray; */
+    flex: 2;
+    border-radius: 10px;
+    box-shadow:0px 0px  5px black;
+
+}
+.name-container{
+ flex: 1;
+}
+.name-container label{
+    position: relative;
+    left: -20%;
+}
+.name-container input,.name-container 
+.contact-container{
+flex: 1;
+}
+
+.name-container{
+    margin-left: 28px;
+    padding: 2%;
+}
+
+.name label{
+    margin-left: -5%;
+}
+
+.name input{
+    margin-left: -10%;
+    height: 35px;
+    width: 50%;
+}
+
+.address label{
+    margin-left: -5%;
+}
+
+.address textarea{
+    margin-top: 5%;
+    margin-left:0%;
+    padding: 5%;
+    resize: none;
+    width: 50%;
+}
+
+.btn-save{
+    margin-top: 10%;
+    margin-left: 60%;
+}
+
+.buton{
+    color: white;
+    background-color: blue;
+    font-size: 100%;
+    width: 80%;
+    height: 30px;
+    border: none;
+
+}
+
+.contact-container{
+    padding: 2%;
+}
+/* .con-name,.con,.email,.location{
+    margin-top: 2%;
+    margin-left: -70%;
+} */
+.con-name label{
+    margin-left: -50%;
+}
+.con-name input{
+    margin-left: 12%;
+    width: 80%;
+    height: 30px;
+}
+
+.con label{
+    margin-left: -50%;
+}
+
+.con input{
+    margin-left: 25%;
+    margin-top: 10%;
+    width: 80%;
+    height: 30px;
+}
+
+.email label{
+    margin-left: -50%;
+}
+.email input{
+    margin-left: 38%;
+    margin-top: 10%;
+    width: 80%;
+    height: 30px;
+}
+
+.location label{
+    margin-left: -50%;
+}
+.location input{
+    margin-left: 30%;
+    margin-top: 10%;
+    width: 80%;
+    height: 30px;
+}
+
+.files-container label{
+    margin-left: 0%;
+    font-size: 25px;
+}
+
+.files-container input{
+    margin-top: 0%;
+    font-size: large;
+    margin-left: 10%;
+}
+.vendorsave{
+    width: 10%;
+    margin:auto;
+}
+
+/* .upload-btn-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    padding: 5%;
+    background-color: blue;
+  }
+  
+  .btn {
+    border: 2px solid gray;
+    color: gray;
+    background-color: blue;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  .upload-btn-wrapper input[type=file] {
+    font-size: 100px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+  } */
+
+.files{
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* Added for handling primary, secondary contact */
+
+.primaryContactHd{
+
+    margin-left: 15px;
+
+    border-top-right-radius: 50px;
+
+}
+
+.primaryContactDtaRow{
+
+    width: 99%;
+
+    margin-left: 2px;
+
+    /* border-top: solid black 1px; */
+
+    padding-top: 2px;
+
+}

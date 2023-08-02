@@ -1,0 +1,20 @@
+.input-group-text{
+    font-size:x-small;
+}
+h6{
+    margin-top: 1rem;
+}
+
+h7{
+    margin-top: 1rem;
+}
+.card{
+    border-radius: 10px !important; 
+    border-color:whitesmoke !important;
+    height: 8rem !important;
+}
+.savendsubmit{
+ margin-top:4vh !important;
+margin-right: 55vh;
+ }
+

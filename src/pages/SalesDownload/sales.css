@@ -1,0 +1,19 @@
+.ag-root-wrapper.ag-layout-normal {
+  height: 100% !important;
+  /* margin-left: 1% !important; */
+}
+
+.text {
+  font-size: xx-small;
+}
+
+.ag-root-wrapper.ag-ltr.ag-layout-normal {
+  margin-top: 20px !important;
+}
+
+.react-datepicker__input-container {
+  position: relative !important;
+  display: inline-block !important;
+  width: 100% !important;
+  margin-top: -3px !important;
+}

@@ -11,7 +11,11 @@ export default function AccordionList({ accordionData, handleToggle, toggle }) {
     console.log("windowsss", window.id);
     if (window.id != 0) {
       axios
-        .get(`http://localhost:8082/gktsage/user/get/${window.id}`)
+        .get(`${window.baseUrl}user/get/${window.id}`,{
+          headers: {
+            'Authorization': `Bearer ${localStorage.getItem("token")}`
+          }
+        })
         .then(res => {
           console.log("data", res.data);
         });

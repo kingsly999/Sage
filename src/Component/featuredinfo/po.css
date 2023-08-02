@@ -1,18 +1,19 @@
-.po-logo{
-    height: 75vmin;
-    width: 40vw;
-    margin-right: 20vw;
-    margin-top: 6vh;
-    margin-left: 100px;
+.col-gap{
+    column-gap:80px;
+    justify-content: center;
 }
-.mb-4{
-    font-weight: 700;
-    font-size: large;
+.input-group-text{
+    font-size: smaller !important;
 }
-
-@media screen and (min-width:1920px){
-    .card{
-        margin-top: 5rem !important;
-        margin-right: 2rem !important;
-    }
+.fs{
+    font-size:medium !important;
+}
+.fs1{
+    font-size:smaller !important;
+}
+h6{
+    opacity:0.7654;
+}
+.fs2{
+    font-size: smaller !important;
 }
