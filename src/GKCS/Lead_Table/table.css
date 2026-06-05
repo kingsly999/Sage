@@ -1,0 +1,39 @@
+.my-custom-grid .ag-body-viewport {
+   
+    overflow-x: auto !important;
+    
+    }
+    
+    .my-custom-grid .ag-body-viewport-wrapper.ag-layout-normal {
+    overflow-x: auto;
+    
+    }
+    .my-custom-grid ::-webkit-scrollbar {
+    -webkit-appearance: none;
+    width: 3px;
+    height: 3px;
+    }
+    .my-custom-grid ::-webkit-scrollbar-thumb {
+    border-radius: 4px;
+    background-color: rgba(0,0,0,.5);
+    box-shadow: 0 0 1px rgba(255,255,255,.5);
+    
+    }
+    .my-custom-grid ::-webkit-scrollbar-thumb:hover{
+        background-color: rgba(0,0,0,.5);
+        cursor: pointer;
+    } 
+    
+    @media(device-width: 768px) and (device-height: 1024px){
+    ::-webkit-scrollbar {
+    -webkit-appearance: none;
+    width: 7px;
+    }
+    .my-custom-grid ::-webkit-scrollbar-thumb {
+    border-radius: 4px;
+    background-color: rgba(0,0,0,.5);
+    -webkit-box-shadow: 0 0 1px rgba(31, 28, 28, 0.5);
+    }
+    }
+
+    

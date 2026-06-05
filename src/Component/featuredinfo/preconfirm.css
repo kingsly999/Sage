@@ -14,3 +14,8 @@ h7{
 .fs{
     font-size: small;
 }
+
+
+.date-picker input{
+    border-radius: 0px;
+}

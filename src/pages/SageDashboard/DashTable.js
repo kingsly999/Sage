@@ -117,10 +117,7 @@ useEffect(() => {
 
 
   
-  return (
-    <div>
-  
-  <div>    
+  return (   
     <div className="ag-theme-alpine mt-3" style={{ height:253}}>
      <AgGridReact
              ref={gridRef}
@@ -133,9 +130,6 @@ useEffect(() => {
       /> 
 
        </div>
-     </div>
-
-     </div>
    );
 }
 

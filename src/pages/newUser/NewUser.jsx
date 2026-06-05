@@ -11,6 +11,8 @@ import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import Switch from "@mui/material/Switch";
 import { styled } from "@mui/material/styles";
+import { MultiSelect } from "react-multi-select-component";
+
 
 const AntSwitch = styled(Switch)(({ theme }) => ({
   width: 40,
@@ -184,6 +186,12 @@ export default function NewUser() {
         });
     }
   });
+
+  // function handleChange(selectedList) {
+  //   debugger;
+  //   setUsrrole(selectedList);
+  // }
+
   let handleChange = event => {
     let value = Array.from(
       event.target.selectedOptions,
@@ -192,6 +200,15 @@ export default function NewUser() {
     setUsrrole(value);
     console.log("user", usrrole);
   };
+
+  // let handleChange = event => {
+  //   let value = Array.from(
+  //     event.target.selectedOptions,
+  //     option => option.value
+  //   );
+  //   setUsrrole(value);
+  //   console.log("user", usrrole);
+  // };
 
   let handleChange1 = event => {
     console.log("user comapnies");
@@ -226,6 +243,7 @@ export default function NewUser() {
             }
           )
           .then(async res => {
+            debugger;
             if (res.status === 200) {
               let data = JSON.stringify({
                 employeeId: userid,
@@ -244,6 +262,7 @@ export default function NewUser() {
                 department: department1,
                 userRoles: usrrole,
                 password: password,
+                status : status ? "Active" : "InActive"
               });
 
               try {
@@ -391,6 +410,7 @@ export default function NewUser() {
         department: department1,
         userRoles: usrrole,
         password: password,
+        status : status ? "Active" : "InActive"
       });
 
       try {
@@ -566,7 +586,7 @@ export default function NewUser() {
           .catch(error => {
             if (error.response.status === 409) {
               toast.update(id, {
-                render: idename.toUpperCase() + " is already assigned ",
+                render: "Identity name "+idename.toUpperCase() + " is already assigned ",
                 type: "alert",
                 isLoading: false,
                 autoClose: true,
@@ -708,7 +728,7 @@ export default function NewUser() {
           toast.update(id, {
             render: "Email Domain does not exist",
             type: "error",
-            isLoading: false,
+            isLoading: false, 
             autoClose: true,
             closeButton: true,
             theme: "colored",
@@ -730,7 +750,7 @@ export default function NewUser() {
 
   return (
     <div>
-      <SageMenu />
+      {/* <SageMenu /> */}
       <div>
         <div className="container-fluid shadow-sm border bg-body rounded-3">
           <div className="row mt-3 shadow-lg3 p-2 rounded-4 ">
@@ -887,6 +907,14 @@ export default function NewUser() {
                       <option value={lead.roleCode}> {lead.roleCode}</option>
                     ))}
                   </select>
+
+                  {/* <MultiSelect
+                  className="form-select"
+                    options={role}
+                    value={usrrole}
+                    onChange={handleChange}
+                    labelledBy={"Select"}
+                  /> */}
                 </div>
               </div>
 

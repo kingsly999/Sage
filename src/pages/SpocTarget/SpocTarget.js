@@ -34,6 +34,7 @@ export default function Sales(){
    const[q4,setQ4] = useState(true);
    const[targetYear,setTargetYear] = useState('');
    
+   
    const requestOptions = {
 
      headers : {
@@ -163,7 +164,7 @@ try{
 
     return(
         <div>
-        <SageNMenu />
+        {/* <SageNMenu /> */}
         <div className="container-lg mt-5">
         
             <div className="row p-2 col-gap shadow-lg bg-body rounded-3">

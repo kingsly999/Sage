@@ -104,6 +104,7 @@ function DataTable() {
  
 
 const gridRef = useRef();
+const rowHeight = 35;
 const [rowData, setRowData] = useState();
 const [columnDefs, setColumnDefs] = useState([
 {field: 'id',headerName : 'ID',hide : true,cellStyle: {'text-align':'center'}},
@@ -144,10 +145,10 @@ return {
   }, []);
   return (
 <div>
-<SageNMenu/>
+{/* <SageNMenu/> */}
 <div>
 <h4>Utility List</h4>
-<div   className="ag-theme-alpine" style={{ height: 400}}>
+<div   className="ag-theme-alpine" style={{ height: 450}}>
 <AgGridReact
              ref={gridRef}
              rowData={rowData}
@@ -155,6 +156,7 @@ return {
              defaultColDef={defaultColDef}
              pagination={true}
              paginationPageSize={10}
+             rowHeight={rowHeight}
              />
 </div>
 </div>

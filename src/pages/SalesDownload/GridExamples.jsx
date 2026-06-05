@@ -154,9 +154,7 @@ const GridExamples = () => {
 
       .get(
 
-        `${window.baseUrl}user/get/reporteesfrom?employeeId=${
-
-          Manager[e.target.options.selectedIndex - 1].employeeId
+        `${window.baseUrl}user/get/reporteesfrom?employeeId=${Manager[e.target.options.selectedIndex - 1].employeeId
 
         }`,
 
@@ -363,11 +361,6 @@ const GridExamples = () => {
 
     if (fltrDts[0] != null && fltrDts[1] != null) {
 
-      alert("done " + fltrDts);
-
-
-
-
       let qryJson = {};
 
       qryJson.dates = fltrDts;
@@ -437,7 +430,7 @@ const GridExamples = () => {
 
     <div>
 
-      <SageNMenu />
+      {/* <SageNMenu /> */}
 
       <div className="container-fluid">
 
@@ -625,7 +618,7 @@ const GridExamples = () => {
 
         {/* On div wrapping Grid a) specify theme CSS Class Class and b) sets Grid size */}
 
-        <div className="ag-theme-alpine" style={{ width: 1250, height: 660 }}>
+        <div className="ag-theme-alpine" style={{ width: 1250, height: 600 }}>
 
           <AgGridReact
 

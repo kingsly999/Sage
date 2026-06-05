@@ -1,0 +1,44 @@
+{
+  "name": "Sage",
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "display": "standalone",
+  "scope": "http://digital.globalknowledgetech/",
+  "start_url": "http://digital.globalknowledgetech.com:8180/",
+  "prefer_related_applications" : true,
+  "icons": [
+    {
+      "src": "maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "sagetxtblack.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "digital.globalknowledgetech.com",
+      "url": "http://digital.globalknowledgetech.com:8180/"
+    }
+  ]
+}
+

@@ -1,0 +1,41 @@
+.VictoryContainer{
+    position: absolute !important;
+    height: 90% !important;
+}
+
+/* .loginDetails th,td{
+    border: 1px solid black ;
+}
+
+.loginDetails th{
+    padding : 0.5rem;
+}
+.loginDetails tr{
+    height: 20px;
+} */
+
+.detailsTable{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    
+}
+
+.detailsTable tr{
+    border-bottom: 1px solid black;
+}
+
+.detailsTable th,td{
+    padding: 10px;
+}
+
+/* .detailsTable th{
+    font-size: 70%;
+}
+
+.detailsTable td{
+    font-size: 73%;
+} */
+
+

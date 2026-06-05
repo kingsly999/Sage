@@ -361,7 +361,7 @@ sethalfradiovalue('');
 
  return (
   <div>
-<SageNMenu/>
+{/* <SageNMenu/> */}
 <h3>SalesTarget</h3> 
   <div className='row'>
 

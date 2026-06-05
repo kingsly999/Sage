@@ -42,3 +42,20 @@
 .train{
     margin-right: 87%;
 }
+
+.primaryContactHd{
+ 
+    /* margin-left: 15px; */
+   margin-left: 0px;
+    border-top-right-radius: 50px;
+ 
+}
+
+.personIcon{
+    color: blue;
+    cursor: pointer;
+}
+
+.personIcon :hover{
+    color: red;
+}

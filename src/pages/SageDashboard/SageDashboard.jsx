@@ -1486,7 +1486,7 @@ axios
 
     return (
         <div>
-            <SageMenu/>
+            {/* <SageMenu/> */}
             {(user_authority.includes(5) || user_authority.includes(3)) ? 
             <div class="container px-2 mt-1">
             <div class="row">
@@ -2242,14 +2242,14 @@ axios
             <div class="col-lg-9">
             <div class="notification-title" style={{ textAlign: "left", padding: "3px" }}>
 
-  <button class="btn btn-link text-muted" style={{ fontSize: "8.8px", fontWeight: "bold" }} onClick={() => {ReqNum(notification.subject.substring(0, notification.subject.indexOf(':'))); ClearReqNum(notification.notificationId)}}>
-    {notification.subject.substring(0, notification.subject.indexOf(':'))}
+  <button class="btn btn-link text-muted" style={{ fontSize: "8.8px", fontWeight: "bold" }} onClick={() => {ReqNum(notification?.subject.substring(0, notification?.subject.indexOf(':'))); ClearReqNum(notification?.notificationId)}}>
+    {notification?.subject.substring(0, notification?.subject.indexOf(':'))}
   </button>
-  {notification.subject.substring(notification.subject.indexOf(':') + 1)}
+  {notification?.subject.substring(notification?.subject.indexOf(':') + 1)}
 </div>
             </div>
             <div class="col-lg-3">
-            <div class="btn btn-sm" onClick={() => handleClearNotification(notification.notificationId)}>
+            <div class="btn btn-sm" onClick={() => handleClearNotification(notification?.notificationId)}>
              <BsCheck2All/> </div>
            </div> 
            </div>

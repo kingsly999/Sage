@@ -10,7 +10,7 @@ import DownloadIcon from "@mui/icons-material/Download";
 import DeleteOutlineIcon from "@mui/icons-material/DeleteOutline";
 import { FaRegPlusSquare } from "react-icons/fa";
 import { toast } from "react-toastify";
-
+import LaunchOutlinedIcon from '@mui/icons-material/LaunchOutlined';
 import Form from "react-bootstrap/Form";
 
 import InputGroup from "react-bootstrap/InputGroup";
@@ -20,6 +20,8 @@ import {
   BsFillEnvelopeFill,
   BsFillTelephoneFill,
 } from "react-icons/bs";
+import { FaToggleOff } from "react-icons/fa";
+import { FaToggleOn } from "react-icons/fa";
 
 export default function FormsBar() {
   const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -48,6 +50,26 @@ export default function FormsBar() {
   const [id, setId] = useState(0);
   const navigate = useNavigate();
   const [error, setError] = useState("");
+  const[vendorweb,setvendorWeb] = useState("");
+  const[gstno,setgstno]=useState("");
+  const[gstname,setgstname]=useState("");
+  const [vatno, setVatno] = useState();
+  const [showGSTFields, setShowGSTFields] = useState(true);
+
+  const handleToggleChange = () => {
+    setShowGSTFields((prevShowGSTFields) => !prevShowGSTFields);
+    if (!showGSTFields) {
+      // Switching from VAT to GST
+      setVatno('');
+    } else {
+      // Switching from GST to VAT
+      setgstno('');
+      setgstname('');
+      
+    }
+  };
+
+  
 
   useEffect(() => {
     if (localStorage.getItem("VendorId")) {
@@ -74,16 +96,18 @@ export default function FormsBar() {
           setCompFormName(res.data.compDoc);
           setNdaFormName(res.data.ndaAttach);
           setPrimaryContactName(res.data.primaryContactName);
-
           setPrimaryContactMail(res.data.primaryContactMail);
-
           setPrimaryContactPhone(res.data.primaryContactPhone);
-
           setSecondaryContactName(res.data.secondaryContactName);
-
           setSecondaryContactMail(res.data.secondaryContactMail);
-
           setSecondaryContactPhone(res.data.secondaryContactPhone);
+          setgstname(res.data.gstName);
+          setgstno(res.data. gstNumber);
+          setvendorWeb(res.data.venWebLink);
+          setVatno(res.data.vatNumber);
+          if(res.data.vatNumber.length >0 ){
+            setShowGSTFields(false);
+          }
         });
     }
   }, []);
@@ -172,6 +196,10 @@ export default function FormsBar() {
       secondaryContactName: secondaryContactName,
       secondaryContactMail: secondaryContactMail,
       secondaryContactPhone: secondaryContactPhone,
+      gstNumber:gstno,
+      gstName:gstname,
+      venWebLink : vendorweb,
+      vatNumber : vatno
     });
     try {
       const config = {
@@ -182,18 +210,42 @@ export default function FormsBar() {
       };
 
       const formData = new FormData();
-      files.push(reg_form);
-      files.push(comp_doc);
-      files.push(NDA_attach);
-      filename.push(
-        regFormName.substring(0, regFormName.lastIndexOf(".")) || regFormName
-      );
-      filename.push(
-        compFormName.substring(0, compFormName.lastIndexOf(".")) || compFormName
-      );
-      filename.push(
-        ndaFormName.substring(0, ndaFormName.lastIndexOf(".")) || ndaFormName
-      );
+      // files.push(reg_form);
+      // files.push(comp_doc);
+      // files.push(NDA_attach);
+      // filename.push(
+      //   regFormName
+      // );
+      // filename.push(
+      //   compFormName
+      // );
+      // filename.push(
+      //   ndaFormName
+      // );
+      if (reg_form != null) {
+        files.push(reg_form);
+      }
+      if (comp_doc != null) {
+        files.push(comp_doc);
+      }
+      if (NDA_attach != null) {
+        files.push(NDA_attach);
+      }
+      if (reg_form != null) {
+        filename.push(
+           regFormName
+        );
+      }
+      if (comp_doc != null) {
+        filename.push(
+           compFormName
+        );
+      }
+      if (NDA_attach != null) {
+        filename.push(
+           ndaFormName
+        );
+      }
       formData.append("vendor", data);
       for (var i = 0; i < files.length; i++) {
         formData.append("files", files[i]);
@@ -308,17 +360,17 @@ export default function FormsBar() {
     }
     if (regFormName.length > 0) {
       filename.push(
-        regFormName.substring(0, regFormName.lastIndexOf(".")) || regFormName
+         regFormName
       );
     }
     if (compFormName.length > 0) {
       filename.push(
-        compFormName.substring(0, compFormName.lastIndexOf(".")) || compFormName
+         compFormName
       );
     }
     if (ndaFormName.length > 0) {
       filename.push(
-        ndaFormName.substring(0, ndaFormName.lastIndexOf(".")) || ndaFormName
+         ndaFormName
       );
     }
     console.log(files);
@@ -341,8 +393,11 @@ export default function FormsBar() {
       secondaryContactName: secondaryContactName,
       secondaryContactMail: secondaryContactMail,
       secondaryContactPhone: secondaryContactPhone,
+      gstNumber:gstno,
+      gstName:gstname,
+      venWebLink : vendorweb,
+      vatNumber : vatno
     });
-    console.log(data);
 
 
     try {
@@ -441,7 +496,7 @@ export default function FormsBar() {
 
   return (
     <div>
-      <SageNMenu />
+      {/* <SageNMenu /> */}
       <div>
         <div className="files">Vendor Form</div>
         <div className="row column-gap vendor heightaln">
@@ -463,7 +518,24 @@ export default function FormsBar() {
                   />
                 </div>
               </div>
-            </div>
+              <div className="col-sm-12 col-md-6 mt-1">
+                <div className=" input-group">
+                  <span className="col col-sm-2 col-md-5 input-group-text">
+                   Vendor Website
+                  </span>
+                  <input
+                    className="form-control"
+                    value={vendorweb}
+                    name="vendorweb"
+                    id="vendor-web"
+                    onChange={e => {
+                      setvendorWeb(e.target.value);
+                    }}
+                  ></input>
+                  <button style={{border:"none"}}> <a href={vendorweb} target="_blank"><LaunchOutlinedIcon/></a> </button>
+                </div>
+              </div>
+            </div>  
             <div className="row heightaln">
               <div className="col-sm-12 col-md-6 mt-1">
                 <div className=" input-group">
@@ -492,8 +564,7 @@ export default function FormsBar() {
                     value={vendor_ph_no}
                     name="vendor_ph_no"
                     id="vendor-contact"
-                    placeholder="XXXXX XXXXX"
-                    maxLength="10"
+                    maxLength="20"
                     minLength="10"
                     onChange={e => {
                       setVendor_ph_no(e.target.value);
@@ -541,8 +612,8 @@ export default function FormsBar() {
             </div>
 
             <div className="row heightaln">
-              <div className="col-sm-12 mt-1">
-                <div className=" input-group">
+              {/* <div className="col col-sm-12 col-md-4 mt-1"> */}
+                <div className=" input-group mt-1">
                   <span className="col col-sm-3 col-md-2 input-group-text">
                     Address
                   </span>
@@ -557,9 +628,80 @@ export default function FormsBar() {
                     }}
                   ></textarea>
                 </div>
+              {/* </div> */}
+              </div>
+
+              <div className="row mt-3">
+              <div className="col"> {(
+                <button type="button" className="btn" style={{ width: "180px" }} onClick={handleToggleChange}>
+                  {showGSTFields ? (
+                    <>
+ 
+                      GST <FaToggleOff style={{ fontSize: "25px" }} /> VAT
+                    </>
+                  ) : (
+                    <>
+                      GST <FaToggleOn style={{ fontSize: "25px" }} /> VAT
+                    </>
+                  )}
+                </button>)}
+              </div>
+              <div className="col">
+                {showGSTFields ? (
+ 
+                  <div className="input-group">
+                    <span className="input-group-text col-md-4">
+                      GST Number
+                    </span>
+                    <input
+                      className="form-control"
+                      aria-label="Default select example"
+                      type="text"
+                      value={gstno}
+                      // name="trainerEmpId"
+                      // id="trainerEmpId"
+                      // readOnly
+                      required
+                      onChange={(e) => setgstno(e.target.value)}
+                    />
+                  </div>) : (<div className="input-group">
+                    <span className="input-group-text col-md-4">
+                      VAT Number
+                    </span>
+                    <input
+                      className="form-control"
+                      aria-label="Default select example"
+                      type="text"
+                      value={vatno}
+                      // name="trainerEmpId"
+                      // id="trainerEmpId"
+                      // readOnly
+                      required
+                      onChange={(e) => setVatno(e.target.value)}
+                    />
+                  </div>
+          )}
+              </div>
+              <div className="col">
+                {showGSTFields ? (
+                  <div className="input-group">
+                    <span className="input-group-text col-md-4">GST Name</span>
+                    <input
+                      className="form-control"
+                      aria-label="Default select example"
+                      type="text"
+                      value={gstname}
+                      // name="trainerEmpId"
+                      // id="trainerEmpId"
+                      // readOnly
+                      required
+                      onChange={(e) => setgstname(e.target.value)}
+                    />
+                  </div>) : (null
+                )}
               </div>
             </div>
-            <div className="row mt-2">
+            <div className="row mt-2" style={{marginLeft:"2px"}}>
               <div className="col-8 col-md-3 bg-primary text-white primaryContactHd">
                 Primary Contact
               </div>
@@ -630,7 +772,7 @@ export default function FormsBar() {
               </div>
             </div>
 
-            <div className="row">
+            <div className="row" style={{marginLeft:"2px"}}>
               <div className="col-8 col-md-3 bg-primary text-white primaryContactHd">
                 Secondary Contact
               </div>
@@ -729,16 +871,16 @@ export default function FormsBar() {
           <div className="col-12 col-md-3 boxshdow2 vendor1">
             <label className="files">File Uploads(PDF)</label>
             <div className="row heightaln thTxtLeft">
-              {hide ? (
+              {regFormName && hide ? (
                 <div className="row heightaln">
                   <div className="col-12 col-md-7 thTxtLeft">Reg Form </div>
                   <div className="col-12 col-md-5 ">
                     <DownloadIcon
-                      className="profileicon"
+                      className="profileicon" style={{cursor : "pointer"}}
                       onClick={e => fileDownload(regFormName)}
                     />
                     <DeleteOutlineIcon
-                      className="profileicon"
+                      className="profileicon" style={{cursor : "pointer"}}
                       onClick={e => fileDelete(regFormName, "regForm")}
                     />
                     <label>
@@ -750,7 +892,7 @@ export default function FormsBar() {
                           setRegFormName(e.target.files[0].name);
                         }}
                       ></input>
-                      <FaRegPlusSquare className="addfile" />
+                      <FaRegPlusSquare style={{cursor : "pointer"}} className="addfile" />
                     </label>
                   </div>
                   <div>
@@ -778,18 +920,18 @@ export default function FormsBar() {
               )}
             </div>
             <div className="row heightaln thTxtLeft">
-              {hide ? (
+              {compFormName && hide ? (
                 <div className="row heightaln">
                   <div className="col-12 col-md-7 thTxtLeft">
                     Company Document
                   </div>
                   <div className="col-12 col-md-5">
                     <DownloadIcon
-                      className="profileicon"
+                      className="profileicon" style={{cursor : "pointer"}}
                       onClick={e => fileDownload(compFormName)}
                     />
                     <DeleteOutlineIcon
-                      className="profileicon"
+                      className="profileicon" style={{cursor : "pointer"}}
                       onClick={e => fileDelete(compFormName, "company")}
                     />
                     <label>
@@ -801,7 +943,7 @@ export default function FormsBar() {
                           setCompFormName(e.target.files[0].name);
                         }}
                       ></input>
-                      <FaRegPlusSquare className="addfile" />
+                      <FaRegPlusSquare style={{cursor : "pointer"}} className="addfile" />
                     </label>
                   </div>
                   <div>
@@ -829,7 +971,7 @@ export default function FormsBar() {
               )}
             </div>
             <div className="row  heightaln thTxtLeft">
-              {hide ? (
+              {ndaFormName && hide ? (
                 <div className="row heightaln">
                   <div className="col-12 col-md-7 thTxtLeft">
                     NDA Attachment{" "}
@@ -837,10 +979,12 @@ export default function FormsBar() {
                   <div className="col-12 col-md-5">
                     <DownloadIcon
                       className="profileicon"
+                      style={{cursor : "pointer"}}
                       onClick={e => fileDownload(ndaFormName)}
                     />
                     <DeleteOutlineIcon
                       className="profileicon"
+                      style={{cursor : "pointer"}}
                       onClick={e => fileDelete(ndaFormName, "ndaAttach")}
                     />
                     <label>
@@ -852,7 +996,7 @@ export default function FormsBar() {
                           setNdaFormName(e.target.files[0].name);
                         }}
                       ></input>
-                      <FaRegPlusSquare className="addfile" />
+                      <FaRegPlusSquare style={{cursor : "pointer"}} className="addfile" />
                     </label>
                   </div>
                   <div>

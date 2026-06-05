@@ -58,7 +58,7 @@ else{
         // <body>
         < Container fluid>
           <div className="row">
-           <SageNMenu/>
+           {/* <SageNMenu/> */}
           
             <div className="col-lg-8">
                <img className="pas-logo" src={ChangePas}></img>

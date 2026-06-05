@@ -1,0 +1,8 @@
+.nav{
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+}
+
+.nav-fill .nav-item, .nav-fill>.nav-link {
+    flex: 0 0 auto;
+}

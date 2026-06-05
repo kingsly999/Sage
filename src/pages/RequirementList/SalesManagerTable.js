@@ -80,9 +80,9 @@ function Update(id,managerConsent1,managerConsent2){
  }, [])
  return (
    <div>
-    <SageMenu/>
+    {/* <SageMenu/> */}
     <h3>Consent Table</h3>
-<div className="ag-theme-alpine" style={{ height: 400}}>
+<div className="ag-theme-alpine" style={{ height: 450}}>
        <AgGridReact
            ref={gridRef}
            rowData={rowData}
@@ -90,6 +90,7 @@ function Update(id,managerConsent1,managerConsent2){
            defaultColDef={defaultColDef}
            pagination={true}
            paginationPageSize={10}
+           rowHeight={35}
           />
      </div>
    </div>

@@ -204,7 +204,14 @@ export default function DataTable() {
 
     {field: 'technology', filter: true,headerName:'Technology',cellStyle: {'text-align':'center'}},
 
-    {field: 'ReAssign', filter: true, hide : authority.includes(4)?false : true ,headerName:'ReAssign',cellStyle: {'text-align':'center'}, editable : false, cellRendererFramework : (params) => <div><button style={{height : 38+"px"}} onClick = {e => reAssignDeliveryManager(params.data.id)}>Re-Assign to me</button></div>},
+    {field: 'ReAssign', filter: true, hide : authority.includes(4)?false : true ,headerName:'ReAssign',cellStyle: {'text-align':'center'}, editable : false, cellRendererFramework : (params) =>
+    
+     <div >
+      {params.data.deliverySpocName !== localStorage.getItem("user_name") ?
+      <button className=' btn btn-primary'  style={{height : "32px",display:"flex",justifyContent:"center",alignItems:"center",width:"100%",borderRadius:"25px"}} onClick = {e => reAssignDeliveryManager(params.data.id)}>Re-Assign to me</button>
+      : null}
+      </div> 
+      },
   
     {field : 'id',headerName:'Action',cellStyle: {'text-align':'center'}, editable :false,cellRendererFramework : (params) =>
   <div>
@@ -217,9 +224,9 @@ export default function DataTable() {
   return (
     
     <div>
-      <SageMenu/>
+      {/* <SageMenu/> */}
       <div className='req-top'>Requirement List</div> 
-      <div className="ag-theme-alpine" style={{ height: 470}}>
+      <div className="ag-theme-alpine" style={{ height: 450}}>
         <AgGridReact
           rowData={tableData}
           columnDefs={columnDefs}
@@ -228,6 +235,8 @@ export default function DataTable() {
           editType={'fullRow'}
           pagination={true}
           paginationPageSize={10}
+          rowHeight={35}
+
         />
       </div>
     </div>

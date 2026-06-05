@@ -1903,12 +1903,12 @@ export default function Forms() {
   
   function dataCheck() {
     const id = toast.loading("Please wait...", {});
-    if (cus_name !== "" && con_name !== '' && mobile_num !== '') { 
+    if (cus_name !== "" && con_name !== '' && mobile_num !== '' && email!="" ) { 
             axios
               .get(
                 `${
                   window.baseUrl
-                }customer/get/verify?mobileNumber=${mobile_num}`,
+                }customer/get/verify?values=${mobile_num},${email}`,
                 {
                   headers: {
                     Authorization: `Bearer ${localStorage.getItem("token")}`,
@@ -1939,7 +1939,14 @@ export default function Forms() {
                 }
               })
               .catch(error => {
-                console.log(error);
+                toast.update(id, {
+                  render: "Network Error! Please try later",
+                  type: "error",
+                  isLoading: false,
+                  autoClose: true,
+                  closeButton: true,
+                  theme:'colored'
+                });
               });
           
     
@@ -2244,7 +2251,7 @@ export default function Forms() {
 
   return (
     <div>
-      <SageNMenu />
+      {/* <SageNMenu /> */}
       <div>
         {ispop ? (
           <div>
@@ -2274,25 +2281,28 @@ export default function Forms() {
             <div className="row">
               <h4>Customer</h4>
             </div>
+            <div className="row">
+              <div className="col-8">
+             
             <div className="row mt-4">
-              
-              <div className="col-md-4">
+             
+              <div className="col-md-6">
                 <div className="input-group ">
                   <span className="col col-md-5 col-sm-1 input-group-text">
-                    Company Name<span style={{color:"red",fontSize:"15px"}}>&nbsp;*</span> 
+                    Company Name<span style={{color:"red",fontSize:"15px"}}>&nbsp;*</span>
                   </span>
                   <input
                     className="col form-control"
-
+ 
                     type="text"
                     id="customer-name"
-                    
+                   
                     required = {true}
                     onChange={e => setcus_name(e.target.value)}
                   ></input>
                 </div>
                 </div>
-                <div className="col-md-4">
+                <div className="col-md-6">
                   <div className="input-group">
                     <span className="col col-md-5 col-sm-1 input-group-text">
                       Contact Name<span style={{color:"red",fontSize:"15px"}}>&nbsp;*</span>
@@ -2301,13 +2311,17 @@ export default function Forms() {
                       className="col-md-4 form-control"
                       type="text"
                       id="Technology"
-                      
+                     
                       required = {true}
                       onChange={e => setcon_name(e.target.value)}
                     ></input>
                   </div>
                 </div>
-                <div className="col-md-4">
+               
+              </div>
+              <div className="row mt-4">
+             
+              <div className="col-md-6">
                   <div className="input-group">
                     <span className="col col-md-5 col-sm-1 input-group-text">
                       Mobile No<span style={{color:"red",fontSize:"15px"}}>&nbsp;*</span>
@@ -2323,12 +2337,29 @@ export default function Forms() {
                     ></input>
                   </div>
                 </div>
+                <div className="col-md-6">
+                <div className="input-group">
+                    <span className="col col-md-5 col-sm-1 input-group-text">
+                      E-Mail<span style={{color:"red",fontSize:"15px"}}>&nbsp;*</span>
+                    </span>
+                    <input
+                      className="col-md-4 form-control"
+                      type="text"
+                      id="vendor-email"
+                      
+                      required
+                      onChange={e => setEmail(e.target.value)}
+                    ></input>
+                  </div>
+                </div>
+               
+               
+ 
               </div>
-              
-
-              
-                <div className="row mt-2">
-                  <div className="col-md-12">
+              </div>
+              <div className="col-4" style={{display:"flex",justifyContent:"center",alignItems:"center"}}>
+              <div >
+                  <div className="input-group">
                   {update === 1 ? null : ( <button
                     type="button"
                     class="btn btn-primary"
@@ -2338,6 +2369,8 @@ export default function Forms() {
                   </button> )}
                   </div>
                 </div>
+              </div>
+              </div>
           <div className="row mt-5">
               <div className="col col-md-4">
                 <div className="row">
@@ -2353,7 +2386,7 @@ export default function Forms() {
                       <option value=""></option>
                       <option value="B2B">B2B</option>
                       <option value="B2C">B2C</option>
-                      <option value="Public">Public</option>
+                      <option value="Public">B2A</option>
                     </select>
                   </div>
                 </div>
@@ -2460,18 +2493,7 @@ export default function Forms() {
                   </div>
                 </div>
                 <div className="row mt-2">
-                  <div className="input-group">
-                    <span className="col col-md-5 col-sm-1 input-group-text">
-                      E-Mail<span style={{color:"red",fontSize:"15px"}}>&nbsp;*</span>
-                    </span>
-                    <input
-                      className="col-md-4 form-control"
-                      type="text"
-                      id="vendor-email"
-                      required
-                      onChange={e => setEmail(e.target.value)}
-                    ></input>
-                  </div>
+                 
                 </div>
                 <div className="row mt-2">
                   <div className="input-group">
@@ -2489,7 +2511,7 @@ export default function Forms() {
                     ></input>
                   </div>
                 </div>
-                
+               
               </div>
             </div>
             <div className="row mt-2">
@@ -2559,6 +2581,5 @@ export default function Forms() {
           </div>
         </div>
       </div>
-    </div>
-  );
+    </div>  );
 }

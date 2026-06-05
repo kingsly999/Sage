@@ -37,13 +37,13 @@ import { BrowserRouter as Router} from "react-router-dom";
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <div className='tb'>
-  <React.StrictMode>
+  
     <ReactPWAInstallProvider>
     <Router>
     <App />
     </Router>
     </ReactPWAInstallProvider>
-  </React.StrictMode>
+ 
   </div>
 );
 serviceWorkerRegistration.register();

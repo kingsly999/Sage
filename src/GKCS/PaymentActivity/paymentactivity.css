@@ -1,0 +1,25 @@
+.custom-radio {
+    display: none;
+  }
+ 
+ 
+  .custom-radio + .form-check-label::before {
+    content: '';
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin-right: 10px;
+    border: 2px solid #ccc;
+    border-radius: 3px; /* Box shape */
+    vertical-align: middle;
+    cursor: pointer;
+  }
+ 
+  .custom-radio:checked + .form-check-label::before {
+    background-color: #28a745;
+    border-color: #28a745;
+    background-image: url('data:image/svg+xml;charset=UTF-8,%3csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"%3e%3cpath fill="white" d="M6.173 11.238l-3.668-3.668a.5.5 0 0 1 .708-.708l3.093 3.093 7.043-7.043a.5.5 0 0 1 .708.708l-7.5 7.5a.5.5 0 0 1-.707 0z"/%3e%3c/svg%3e');
+    background-size: 16px;
+    background-position: center;
+    background-repeat: no-repeat;
+  }

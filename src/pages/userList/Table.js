@@ -98,11 +98,12 @@ const navigate = useNavigate();
   };
 
   const gridRef = useRef();
+  const rowHeight = 35;
   const [rowData, setRowData] = useState();
   const [columnDefs, setColumnDefs] = useState([
   {field: 'employeeId',headerName : 'EMPID',cellStyle: {'text-align':'center'}},
-   {field:'userName',filter:true,headerName:'USERNAME',cellStyle: {'text-align':'center'}},
-   {field:'email',filter:true,headerName:'EMAIL',cellStyle: {'text-align':'center'}},
+   {field:'userName',filter:true,headerName:'USERNAME',cellStyle: {'text-align':'left'}},
+   {field:'email',filter:true,headerName:'EMAIL',cellStyle: {'text-align':'left'}},
    {field: 'joiningDate', filter: true,headerName:'JOINING DATE',cellStyle: {'text-align':'center'}},
    {field: 'location', filter: true,headerName:'LOCATION',cellStyle: {'text-align':'center'}},
    {headerName: 'Role(s)',field: 'userRoles',valueGetter: (params) => {
@@ -133,20 +134,23 @@ useEffect(() => {
   })
   .then(result => result.json())
   .then(rowData => setRowData(rowData))
+  console.log(rowData);
+  
 }, []);
 
 
  return (
   <div>
-<SageMenu/>
+{/* <SageMenu/> */}
 <h3>User List</h3>
-  <div   className="ag-theme-alpine" style={{ height: 400}}>  
+  <div   className="ag-theme-alpine" style={{ height: 450}}>  
        <AgGridReact
            ref={gridRef}
            rowData={rowData}
            columnDefs={columnDefs}
            defaultColDef={defaultColDef}
             pagination={true}
+            rowHeight={rowHeight}
            paginationPageSize={10}
            />
      </div>

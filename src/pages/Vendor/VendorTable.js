@@ -258,14 +258,19 @@ navigate("/VendorForm")
   const [rowData, setRowData] = useState();
   const [columnDefs, setColumnDefs] = useState([
   {field: 'id',headerName : 'ID',editable :false,cellStyle: {'text-align':'center'},hide:true},
-   {field:'vendorCompName',filter:true,headerName:'VENDOR NAME',editable :false,cellStyle: {'text-align':'center'}},
-   {field:'contactPersonName',filter:true,headerName:'VENDOR CONTACT',editable :false,cellStyle: {'text-align':'center'}},
+   {field:'vendorCompName',filter:true,headerName:'VENDOR NAME',editable :false,cellStyle: {'text-align':'start'}},
+   {field:'contactPersonName',filter:true,headerName:'VENDOR CONTACT',editable :false,cellStyle: {'text-align':'start'}},
+   {field:'vendorEmail',filter:true,headerName:'EMAIL',editable :false,cellStyle: {'text-align':'start'}},
    {field: 'vendorPhNo', filter: true,headerName:'PHONE',editable :false,cellStyle: {'text-align':'center'}},
    {field: 'vendorLocation', filter: true,headerName:'LOCATION',editable :false,cellStyle: {'text-align':'center'}},
-   {field: 'cDate', filter: true,headerName:'DATE',editable :false,cellStyle: {'text-align':'center'}},
+   {field: 'cDate', filter: true,headerName:'DATE',editable :false,cellStyle: {'text-align':'center'},cellRendererFramework : (params) => {
+    let date = new Date(params.data.cDate);
+    return date.getDate()+"/"+(date.getMonth()+1)+"/"+date.getFullYear();
+   }
+  },
  {field : 'ACTION',cellStyle: {'text-align':'center'}, editable :false,cellRendererFramework : (params) =>
  <div>
-   <ModeIcon onClick={e => {handleClick(params.data.id)}}/>
+   <ModeIcon onClick={e => {handleClick(params.data.id)}} style={{cursor:"pointer"}}/>
  </div>
 }
 ]);
@@ -291,10 +296,10 @@ useEffect(() => {
 
  return (
   <div>
-<SageNMenu/>
+{/* <SageNMenu/> */}
 <div>
   <h4>Vendor List</h4>
-  <div   className="ag-theme-alpine" style={{ height: 500}}>
+  <div   className="ag-theme-alpine" style={{ height: 450}}>
        <AgGridReact
            ref={gridRef}
            rowData={rowData}
@@ -305,6 +310,8 @@ useEffect(() => {
            editType={'fullRow'}
            pagination={true}
            paginationPageSize={10}
+           rowHeight={35}
+           alwaysShowHorizontalScroll={true}
            />
      </div>
    </div>

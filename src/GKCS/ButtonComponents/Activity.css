@@ -1,0 +1,4 @@
+.span::after{
+    content: "*";
+    color: red;
+}

@@ -47,7 +47,7 @@ export default function ForexList(){
 
  return (
    <div>
-    <SageNMenu/>
+    {/* <SageNMenu/> */}
    <h3 className='container mt-4'>Forex Rates</h3>
      <div className="ag-theme-alpine" style={{ height: 450}}>
        <AgGridReact

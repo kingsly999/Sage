@@ -178,6 +178,8 @@ return {
 const onPageSizeChanged = useCallback(() => {
   var value = document.getElementById("size").value;
   gridRef.current.api.paginationSetPageSize(Number(value));
+  console.log(value);
+  
 }, []);
 
 function edit(customerId,conId){
@@ -236,13 +238,13 @@ useEffect(() => {
   
   return (
     <div>
-  <SageNMenu/>
+  {/* <SageNMenu/> */}
   <div>
     <h4>CUSTOMER LIST</h4>
-    <div className="row">
-      <div className="col-md-12">
-    <button onClick={addd} style={{width:10+"%"}} className="btn btn-primary">Add Customer</button></div></div>
-    <div   className="ag-theme-alpine" style={{ height: 400}}>
+    <div className="row" style={{width:"100%"}}>
+      <div className="col">
+    <button onClick={addd} style={{width:11+"%"}} className="btn btn-primary">Add Customer</button></div></div>
+    <div   className="ag-theme-alpine" style={{ height: 420}}>
     <div className="pagesize" style={{textAlign:"start"}}>
      Page Size:
      <select onChange={onPageSizeChanged} 
@@ -254,6 +256,7 @@ useEffect(() => {
        <option value="100">100</option>
        </select>
      </div>
+     
          <AgGridReact
              ref={gridRef}
              rowData={tableData}
@@ -261,7 +264,10 @@ useEffect(() => {
              defaultColDef={defaultColDef}
              pagination={true}
              paginationPageSize={10}
+             
+             
              />
+             
        </div>
      </div>
      </div>

@@ -319,7 +319,7 @@ useEffect(() => {
     const annualclientwisedatareverse = annualclientwisedata && [...annualclientwisedata].reverse();
 return (
     <div>
-    <SageMenu/>
+    {/* <SageMenu/> */}
     <div class="container px-2 mt-1">
         <div class="row">
             <div class="col-lg-3">

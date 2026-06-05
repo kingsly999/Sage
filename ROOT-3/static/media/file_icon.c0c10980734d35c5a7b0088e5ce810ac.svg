@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <g id="Group_2235" data-name="Group 2235" transform="translate(-1695 -1226.5)">
+    <g id="Ellipse_258" data-name="Ellipse 258" transform="translate(1695 1226.5)" fill="rgba(71,101,203,0.1)" stroke="#4765cb" stroke-width="1">
+      <circle cx="30" cy="30" r="30" stroke="none"/>
+      <circle cx="30" cy="30" r="29.5" fill="none"/>
+    </g>
+    <g id="Icon_feather-file" data-name="Icon feather-file" transform="translate(1709.199 1239.5)">
+      <path id="Path_2058" data-name="Path 2058" d="M19.5,3H9A3,3,0,0,0,6,6V30a3,3,0,0,0,3,3H27a3,3,0,0,0,3-3V13.5Z" fill="none" stroke="#4765cb" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+      <path id="Path_2059" data-name="Path 2059" d="M19.5,3V13.5H30" fill="none" stroke="#4765cb" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
